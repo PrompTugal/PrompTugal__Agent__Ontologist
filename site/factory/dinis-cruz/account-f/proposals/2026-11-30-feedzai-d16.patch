@@ -1,0 +1,166 @@
+diff --git a/data/companies/feedzai/company.json b/data/companies/feedzai/company.json
+index 03b6cc661..b076ce45f 100644
+--- a/data/companies/feedzai/company.json
++++ b/data/companies/feedzai/company.json
+@@ -4,35 +4,16 @@
+   "type": "company",
+   "name": "Feedzai",
+   "website": "https://www.feedzai.com/",
+-  "what": "AI-native fraud and financial crime prevention platform; founded in Portugal (its CTO, the first employee, is listed by Web Summit from Portugal).",
++  "what": "AI-native fraud and financial crime prevention platform",
+   "category": "security",
+   "country": "Portugal",
+-  "attending": "confirmed: Diogo Guerra (CTO) is listed on the LIS26 session page 'Who let the agent in?'",
+-  "attending_as": "speaker's company",
+   "field_sources": {
+-    "name": [
+-      "s2"
+-    ],
+     "website": [
+       "s3"
+     ],
+     "what": [
+       "s3"
+     ],
+-    "category": [
+-      "s2"
+-    ],
+-    "country": [
+-      "s2"
+-    ],
+-    "attending": [
+-      "s1",
+-      "s2"
+-    ],
+-    "attending_as": [
+-      "s1",
+-      "s2"
+-    ],
+     "founders": [
+       "inv1"
+     ],
+@@ -41,13 +22,7 @@
+     ]
+   },
+   "field_sources_method": "Keyword match on each source's \"supports\" note (newsroom/build/lib/companies-map.mjs, FIELD_RULES); a field that no note names cites every source.",
+-  "aliases": [
+-    {
+-      "name": "Feedzai",
+-      "source": "s1",
+-      "how": "the name in the team's map"
+-    }
+-  ],
++  "aliases": [],
+   "from": {
+     "repository": "SGit-AI/SGit-AI__Website__Web-Summit",
+     "path": "data/companies.json",
+diff --git a/data/companies/feedzai/edges.json b/data/companies/feedzai/edges.json
+index 227034671..23e0e26d7 100644
+--- a/data/companies/feedzai/edges.json
++++ b/data/companies/feedzai/edges.json
+@@ -1,24 +1,5 @@
+ {
+   "$schema": "../../schemas/company-edges.schema.json",
+   "company": "feedzai",
+-  "edges": [
+-    {
+-      "verb": "filed_under",
+-      "to": "topic:security",
+-      "source": "s2",
+-      "by": "newsroom/tools/companies.mjs"
+-    },
+-    {
+-      "verb": "based_in",
+-      "to": "place:portugal",
+-      "source": "s2",
+-      "by": "newsroom/tools/companies.mjs"
+-    },
+-    {
+-      "verb": "appears_in",
+-      "to_url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
+-      "source": "s1",
+-      "by": "newsroom/tools/companies.mjs"
+-    }
+-  ]
++  "edges": []
+ }
+diff --git a/data/companies/feedzai/facts.json b/data/companies/feedzai/facts.json
+index fe492f269..37fe3e48e 100644
+--- a/data/companies/feedzai/facts.json
++++ b/data/companies/feedzai/facts.json
+@@ -2,20 +2,6 @@
+   "$schema": "../../schemas/company-facts.schema.json",
+   "company": "feedzai",
+   "facts": [
+-    {
+-      "id": "f-s1",
+-      "claim": "LIS26 session page: 'Who let the agent in?', 12 Nov, SaaS Summit, Stage 7, names Feedzai as the speaker's organisation",
+-      "source": "s1",
+-      "read_on": "2026-11-01",
+-      "by": "curator@web-summit"
+-    },
+-    {
+-      "id": "f-s2",
+-      "claim": "LIS26 attendee page: Diogo Guerra, CTO, Feedzai; country and industry as listed by Web Summit; public bio",
+-      "source": "s2",
+-      "read_on": "2026-11-01",
+-      "by": "curator@web-summit"
+-    },
+     {
+       "id": "f-s3",
+       "claim": "what the company does, from its own site (title and description)",
+diff --git a/data/companies/feedzai/recheck.json b/data/companies/feedzai/recheck.json
+index 152de2c79..9fb66ded9 100644
+--- a/data/companies/feedzai/recheck.json
++++ b/data/companies/feedzai/recheck.json
+@@ -5,10 +5,6 @@
+     {
+       "checked_at": "2026-11-05T01:49Z",
+       "by": "newsroom@web-summit.dinis",
+-      "summit_page": {
+-        "url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
+-        "status": 200
+-      },
+       "website": {
+         "url": "https://www.feedzai.com/",
+         "status": 200
+diff --git a/data/companies/feedzai/sources.json b/data/companies/feedzai/sources.json
+index d43d80084..ea0ef2a2b 100644
+--- a/data/companies/feedzai/sources.json
++++ b/data/companies/feedzai/sources.json
+@@ -2,22 +2,6 @@
+   "$schema": "../../schemas/company-sources.schema.json",
+   "company": "feedzai",
+   "sources": [
+-    {
+-      "id": "s1",
+-      "url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
+-      "read_on": "2026-11-01",
+-      "read_by": "curator@web-summit",
+-      "supports": "LIS26 session page: 'Who let the agent in?', 12 Nov, SaaS Summit, Stage 7, names Feedzai as the speaker's organisation",
+-      "kind": "summit-session"
+-    },
+-    {
+-      "id": "s2",
+-      "url": "https://websummit.com/attendees/lis26/5c67ec4d-69ac-487e-aeac-153f6e7b0d42/diogo-guerra/",
+-      "read_on": "2026-11-01",
+-      "read_by": "curator@web-summit",
+-      "supports": "LIS26 attendee page: Diogo Guerra, CTO, Feedzai; country and industry as listed by Web Summit; public bio",
+-      "kind": "summit-attendee"
+-    },
+     {
+       "id": "s3",
+       "url": "https://www.feedzai.com/",
+diff --git a/data/schemas/company.schema.json b/data/schemas/company.schema.json
+index 4234169b9..0a8261452 100644
+--- a/data/schemas/company.schema.json
++++ b/data/schemas/company.schema.json
+@@ -12,8 +12,6 @@
+     "what",
+     "category",
+     "country",
+-    "attending",
+-    "attending_as",
+     "field_sources",
+     "aliases",
+     "from"
