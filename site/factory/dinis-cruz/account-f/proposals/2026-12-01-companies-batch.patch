@@ -16912,6 +16912,362 @@ index 6ea49ac77..e2797f055 100644
      {
        "id": "s3",
        "url": "https://you.com/",
+diff --git a/data/evidence/r1255-01/capture.json b/data/evidence/r1255-01/capture.json
+deleted file mode 100644
+index c0a796588..000000000
+--- a/data/evidence/r1255-01/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-01",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/essentials/venue/",
+-  "beat": "summit",
+-  "group": "G1 participant guide",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-02/capture.json b/data/evidence/r1255-02/capture.json
+deleted file mode 100644
+index 463768b4a..000000000
+--- a/data/evidence/r1255-02/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-02",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/essentials/registration/",
+-  "beat": "summit",
+-  "group": "G1 participant guide",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-03/capture.json b/data/evidence/r1255-03/capture.json
+deleted file mode 100644
+index c6402680a..000000000
+--- a/data/evidence/r1255-03/capture.json
++++ /dev/null
+@@ -1,31 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-03",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/essentials/the-city/",
+-  "beat": "summit",
+-  "group": "G1 participant guide",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "Metropolitano de Lisboa",
+-      "ref": "organisation:metropolitano-de-lisboa"
+-    },
+-    {
+-      "as_listed": "Carris",
+-      "ref": "organisation:carris"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-04/capture.json b/data/evidence/r1255-04/capture.json
+deleted file mode 100644
+index 4c222e492..000000000
+--- a/data/evidence/r1255-04/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-04",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/essentials/venue/",
+-  "beat": "summit",
+-  "group": "G1 participant guide",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-05/capture.json b/data/evidence/r1255-05/capture.json
+deleted file mode 100644
+index fe156752b..000000000
+--- a/data/evidence/r1255-05/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-05",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/essentials/app/",
+-  "beat": "summit",
+-  "group": "G1 participant guide",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-06/capture.json b/data/evidence/r1255-06/capture.json
+deleted file mode 100644
+index 37b205810..000000000
+--- a/data/evidence/r1255-06/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-06",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/tickets/",
+-  "beat": "summit",
+-  "group": null,
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-07/capture.json b/data/evidence/r1255-07/capture.json
+deleted file mode 100644
+index 5d9c09611..000000000
+--- a/data/evidence/r1255-07/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-07",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/tracks/",
+-  "beat": "summit",
+-  "group": "G2 the programme",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-08/capture.json b/data/evidence/r1255-08/capture.json
+deleted file mode 100644
+index 481186ca2..000000000
+--- a/data/evidence/r1255-08/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-08",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/schedule/",
+-  "beat": "summit",
+-  "group": "G2 the programme",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-09/capture.json b/data/evidence/r1255-09/capture.json
+deleted file mode 100644
+index 5cc7379c6..000000000
+--- a/data/evidence/r1255-09/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-09",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/news/web-summits-first-state-of-the-industry-survey-finds-tech-torn-on-ai/",
+-  "beat": "announcements",
+-  "group": "G3 the summit in numbers",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-10/capture.json b/data/evidence/r1255-10/capture.json
+deleted file mode 100644
+index 9c94eeff2..000000000
+--- a/data/evidence/r1255-10/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-10",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/marketing/creator-programme-web-summit-2026/",
+-  "beat": "announcements",
+-  "group": "G2 the programme",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1255-11/capture.json b/data/evidence/r1255-11/capture.json
+deleted file mode 100644
+index b32d55306..000000000
+--- a/data/evidence/r1255-11/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1255-11",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/startups-investors/how-we-select-our-startups/",
+-  "beat": "summit",
+-  "group": "G3 the summit in numbers",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/r1546-03/capture.json b/data/evidence/r1546-03/capture.json
+deleted file mode 100644
+index deba5c0d8..000000000
+--- a/data/evidence/r1546-03/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "r1546-03",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/news/women-are-leading-in-tech-so-why-are-so-many-considering-leaving/",
+-  "beat": "announcements",
+-  "group": "G8 women leading in tech",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-04-1945.json",
+-  "run": "2026-11-04T19:45Z",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-04-1945.json"
+-    ]
+-  }
+-}
 diff --git a/data/evidence/v-google-gemini-sla/capture.json b/data/evidence/v-google-gemini-sla/capture.json
 index a3ba1b76e..34e0745b2 100644
 --- a/data/evidence/v-google-gemini-sla/capture.json
@@ -16938,79 +17294,440 @@ index 435568354..e12434ef1 100644
      },
      {
        "as_listed": "Web Summit",
+diff --git a/data/evidence/v-session-ceo-press-conference/capture.json b/data/evidence/v-session-ceo-press-conference/capture.json
+deleted file mode 100644
+index 8b091d3ca..000000000
+--- a/data/evidence/v-session-ceo-press-conference/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-ceo-press-conference",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/dd5600f2-2e3a-4023-a127-d2e8f8521ca0/press-conference-with-web-summit-ceo-and-founder-paddy-cosgrave/",
+-  "beat": "the summit",
+-  "group": "press conferences",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-discord-lisbon-press/capture.json b/data/evidence/v-session-discord-lisbon-press/capture.json
+deleted file mode 100644
+index 0ed3de2d8..000000000
+--- a/data/evidence/v-session-discord-lisbon-press/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-discord-lisbon-press",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/64ee9e86-915d-4051-9d00-6a44a9b8ac54/new-unicorn-in-lisbon-discord-announces-expansion-press-conference/",
+-  "beat": "Portugal",
+-  "group": "press conferences",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-founders-in-portugal-meetup/capture.json b/data/evidence/v-session-founders-in-portugal-meetup/capture.json
+deleted file mode 100644
+index f5b00fd9f..000000000
+--- a/data/evidence/v-session-founders-in-portugal-meetup/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-founders-in-portugal-meetup",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/ed1416dc-d0bd-4231-af12-dcd2c9e15c4e/founders-building-in-portugal-meetup/",
+-  "beat": "Portugal",
+-  "group": "Portugal sessions",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-gravitee-press/capture.json b/data/evidence/v-session-gravitee-press/capture.json
+deleted file mode 100644
+index 5b96134d0..000000000
+--- a/data/evidence/v-session-gravitee-press/capture.json
++++ /dev/null
+@@ -1,18 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-gravitee-press",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/d3cdbf5f-8f51-48b8-9759-4a2c8dc2c441/press-conference-with-gravitee-ceo-rory-blundell-collapsing-confidence-in-agent-ai-security-after-six-months-of-reality/",
+-  "beat": "AI and robotics",
+-  "group": "OVERNIGHT-10NOV pivot",
+-  "names": [],
+-  "desk_file": "desks/curator/2026-11-10-0110.json",
+-  "run": "2026-11-10T01:10Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-10-0110.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-road-2-web-summit-winner-press/capture.json b/data/evidence/v-session-road-2-web-summit-winner-press/capture.json
+deleted file mode 100644
+index 5f62f5eab..000000000
+--- a/data/evidence/v-session-road-2-web-summit-winner-press/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-road-2-web-summit-winner-press",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/66c7529f-b060-4e49-b9ba-817ae6db8f0e/press-conference-road-2-web-summit-2026-winner/",
+-  "beat": "Portugal",
+-  "group": "press conferences",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-spotlight-paraiba-press/capture.json b/data/evidence/v-session-spotlight-paraiba-press/capture.json
+deleted file mode 100644
+index ccfcdb5b4..000000000
+--- a/data/evidence/v-session-spotlight-paraiba-press/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-spotlight-paraiba-press",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/43576352-a9ec-4bae-9f7a-ea7c66336cea/press-conference-web-summit-spotlight-heads-to-paraiba-as-part-of-four-year-pa",
+-  "beat": "the summit",
+-  "group": "press conferences",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-startup-portugal-guide/capture.json b/data/evidence/v-session-startup-portugal-guide/capture.json
+deleted file mode 100644
+index 2bdac9192..000000000
+--- a/data/evidence/v-session-startup-portugal-guide/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-startup-portugal-guide",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/437ebaa7-ccc4-4e89-a01f-0ae1958e7726/a-guide-to-portugal-s-startup-scene-hosted-by-startup-portugal/",
+-  "beat": "Portugal",
+-  "group": "Portugal sessions",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-session-unicorn-factory-scaleups-press/capture.json b/data/evidence/v-session-unicorn-factory-scaleups-press/capture.json
+deleted file mode 100644
+index f73ded4ba..000000000
+--- a/data/evidence/v-session-unicorn-factory-scaleups-press/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-session-unicorn-factory-scaleups-press",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/2bb27ace-17f4-4f46-bec9-c32c7beb2aa1/press-conference-unicorn-factory-lisboa-hub-71-instituto-caldeira-q-branch-lau",
+-  "beat": "Portugal",
+-  "group": "press conferences",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-09-1850.json",
+-  "run": "2026-11-09T18:50Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-09-1850.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/v-websummit-featured-startups-p1/capture.json b/data/evidence/v-websummit-featured-startups-p1/capture.json
+deleted file mode 100644
+index b538880cc..000000000
+--- a/data/evidence/v-websummit-featured-startups-p1/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-websummit-featured-startups-p1",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/featured-startups/",
+-  "beat": "the summit",
+-  "group": "participants",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-08-1845.json",
+-  "run": "2026-11-08T18:45Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-08-1845.json"
+-    ]
+-  }
+-}
 diff --git a/data/evidence/v-websummit-speakers-by-theme/capture.json b/data/evidence/v-websummit-speakers-by-theme/capture.json
-index 8babc4679..ac7f40af4 100644
+deleted file mode 100644
+index 8babc4679..000000000
 --- a/data/evidence/v-websummit-speakers-by-theme/capture.json
-+++ b/data/evidence/v-websummit-speakers-by-theme/capture.json
-@@ -24,7 +24,7 @@
-     },
-     {
-       "as_listed": "Manus AI",
++++ /dev/null
+@@ -1,87 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-websummit-speakers-by-theme",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/speakers/",
+-  "beat": "the summit",
+-  "group": "speakers by theme",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "AgiBot",
+-      "ref": "organisation:agibot"
+-    },
+-    {
+-      "as_listed": "Galbot",
+-      "ref": "organisation:galbot"
+-    },
+-    {
+-      "as_listed": "Unitree",
+-      "ref": "organisation:unitree"
+-    },
+-    {
+-      "as_listed": "Manus AI",
 -      "ref": "company:manus-ai"
-+      "ref": "organisation:manus-ai"
-     },
-     {
-       "as_listed": "ModelBest",
-@@ -36,11 +36,11 @@
-     },
-     {
-       "as_listed": "You.com",
+-    },
+-    {
+-      "as_listed": "ModelBest",
+-      "ref": "organisation:modelbest"
+-    },
+-    {
+-      "as_listed": "MiniMax",
+-      "ref": "organisation:minimax"
+-    },
+-    {
+-      "as_listed": "You.com",
 -      "ref": "company:you-com"
-+      "ref": "organisation:you-com"
-     },
-     {
-       "as_listed": "Replit",
+-    },
+-    {
+-      "as_listed": "Replit",
 -      "ref": "company:replit"
-+      "ref": "organisation:replit"
-     },
-     {
-       "as_listed": "Pony.ai",
-@@ -64,11 +64,11 @@
-     },
-     {
-       "as_listed": "Cloudflare",
+-    },
+-    {
+-      "as_listed": "Pony.ai",
+-      "ref": "organisation:pony-ai"
+-    },
+-    {
+-      "as_listed": "Xpeng Aridge",
+-      "ref": "organisation:xpeng-aridge"
+-    },
+-    {
+-      "as_listed": "Xiaomi",
+-      "ref": "organisation:xiaomi"
+-    },
+-    {
+-      "as_listed": "Rokid",
+-      "ref": "organisation:rokid"
+-    },
+-    {
+-      "as_listed": "Xynova",
+-      "ref": "organisation:xynova"
+-    },
+-    {
+-      "as_listed": "Cloudflare",
 -      "ref": "company:cloudflare"
-+      "ref": "organisation:cloudflare"
-     },
-     {
-       "as_listed": "Eversec Technology",
+-    },
+-    {
+-      "as_listed": "Eversec Technology",
 -      "ref": "company:eversec"
-+      "ref": "organisation:eversec-technology"
-     },
-     {
-       "as_listed": "Tencent",
+-    },
+-    {
+-      "as_listed": "Tencent",
+-      "ref": "organisation:tencent"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-08-1045.json",
+-  "run": "2026-11-08T10:45Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-08-1045.json"
+-    ]
+-  }
+-}
 diff --git a/data/evidence/v-websummit-speakers/capture.json b/data/evidence/v-websummit-speakers/capture.json
-index 690bc62f6..236c7cbb2 100644
+deleted file mode 100644
+index 690bc62f6..000000000
 --- a/data/evidence/v-websummit-speakers/capture.json
-+++ b/data/evidence/v-websummit-speakers/capture.json
-@@ -16,7 +16,7 @@
-     },
-     {
-       "as_listed": "Manus AI",
++++ /dev/null
+@@ -1,79 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "v-websummit-speakers",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/speakers/",
+-  "beat": "summit",
+-  "group": "G11 robotics and AI on stage",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "AgiBot",
+-      "ref": "organisation:agibot"
+-    },
+-    {
+-      "as_listed": "Manus AI",
 -      "ref": "company:manus-ai"
-+      "ref": "organisation:manus-ai"
-     },
-     {
-       "as_listed": "Unitree",
-@@ -56,15 +56,15 @@
-     },
-     {
-       "as_listed": "Replit",
+-    },
+-    {
+-      "as_listed": "Unitree",
+-      "ref": "organisation:unitree"
+-    },
+-    {
+-      "as_listed": "ModelBest",
+-      "ref": "organisation:modelbest"
+-    },
+-    {
+-      "as_listed": "Xiaomi",
+-      "ref": "organisation:xiaomi"
+-    },
+-    {
+-      "as_listed": "Pony.ai",
+-      "ref": "organisation:pony-ai"
+-    },
+-    {
+-      "as_listed": "MiniMax",
+-      "ref": "organisation:minimax"
+-    },
+-    {
+-      "as_listed": "Tencent",
+-      "ref": "organisation:tencent"
+-    },
+-    {
+-      "as_listed": "Rokid",
+-      "ref": "organisation:rokid"
+-    },
+-    {
+-      "as_listed": "Galbot",
+-      "ref": "organisation:galbot"
+-    },
+-    {
+-      "as_listed": "Xpeng",
+-      "ref": "organisation:xpeng"
+-    },
+-    {
+-      "as_listed": "Replit",
 -      "ref": "company:replit"
-+      "ref": "organisation:replit"
-     },
-     {
-       "as_listed": "You.com",
+-    },
+-    {
+-      "as_listed": "You.com",
 -      "ref": "company:you-com"
-+      "ref": "organisation:you-com"
-     },
-     {
-       "as_listed": "Cloudflare",
+-    },
+-    {
+-      "as_listed": "Cloudflare",
 -      "ref": "company:cloudflare"
-+      "ref": "organisation:cloudflare"
-     }
-   ],
-   "desk_file": "desks/curator/2026-11-05-1145.json",
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-05-1145.json",
+-  "run": "2026-11-05T11:45Z (scheduled run, written 12:40)",
+-  "by": "curator@web-summit.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-05-1145.json"
+-    ]
+-  }
+-}
 diff --git a/data/evidence/x-manus-2-0/capture.json b/data/evidence/x-manus-2-0/capture.json
 index 971a59332..53a961029 100644
 --- a/data/evidence/x-manus-2-0/capture.json
@@ -17024,21 +17741,264 @@ index 971a59332..53a961029 100644
      }
    ],
    "desk_file": "desks/curator/2026-11-11-0200.json",
+diff --git a/data/evidence/x-web-summit-thursday-facts/capture.json b/data/evidence/x-web-summit-thursday-facts/capture.json
+deleted file mode 100644
+index e17b0ac9d..000000000
+--- a/data/evidence/x-web-summit-thursday-facts/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-web-summit-thursday-facts",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/schedule/",
+-  "beat": "The summit",
+-  "group": "THU-GUIDE",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-11-2030.json",
+-  "run": "2026-11-11T20:25Z",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-11-2030.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-websummit-future-of-ai/capture.json b/data/evidence/x-websummit-future-of-ai/capture.json
+deleted file mode 100644
+index 99571fddb..000000000
+--- a/data/evidence/x-websummit-future-of-ai/capture.json
++++ /dev/null
+@@ -1,27 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-websummit-future-of-ai",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/391103b5-871a-4a6a-9763-4c3c2b588610/the-future-of-ai/",
+-  "beat": "AI and robotics",
+-  "group": "manual pass",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "Lovable",
+-      "ref": "organisation:lovable"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-10-1410.json",
+-  "run": "2026-11-10-1410 (manual pass, at Vicky's word in the session)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-10-1410.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-ws-breakout-startups/capture.json b/data/evidence/x-ws-breakout-startups/capture.json
+deleted file mode 100644
+index 15021dfb2..000000000
+--- a/data/evidence/x-ws-breakout-startups/capture.json
++++ /dev/null
+@@ -1,39 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-breakout-startups",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/sessions/lis26/1b2f3f6c-8bf5-4ef8-9b45-41716bf85c15/breakout-startups/",
+-  "beat": "The summit",
+-  "group": "discovery leads",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "Bagel Labs",
+-      "ref": "organisation:bagel-labs"
+-    },
+-    {
+-      "as_listed": "Kamino",
+-      "ref": "organisation:kamino"
+-    },
+-    {
+-      "as_listed": "Unframe",
+-      "ref": "organisation:unframe"
+-    },
+-    {
+-      "as_listed": "norriv",
+-      "ref": "organisation:norriv"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-11-0600.json",
+-  "run": "2026-11-11-0600 (discovery workflow: follow-ups to the curator's requests)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-11-0600.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-ws-event-update-refunds/capture.json b/data/evidence/x-ws-event-update-refunds/capture.json
+deleted file mode 100644
+index 103f91f7f..000000000
+--- a/data/evidence/x-ws-event-update-refunds/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-event-update-refunds",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/web-summit/important-event-update-2026/",
+-  "beat": "The summit",
+-  "group": "refunds",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-10-2230.json",
+-  "run": "2026-11-10-2230 (commissioned via conductor.B, relaying Vicky relaying Dinis)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-10-2230.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-ws-event-update/capture.json b/data/evidence/x-ws-event-update/capture.json
+deleted file mode 100644
+index 004cb6fc8..000000000
+--- a/data/evidence/x-ws-event-update/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-event-update",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/web-summit/important-event-update-2026/",
+-  "beat": "The summit",
+-  "group": "storm",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-10-2050.json",
+-  "run": "2026-11-10-2050 (public source for Day 2 now exists)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-10-2050.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-ws-final-figures/capture.json b/data/evidence/x-ws-final-figures/capture.json
+deleted file mode 100644
+index 3ff7e86dc..000000000
+--- a/data/evidence/x-ws-final-figures/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-final-figures",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/blog/news/web-summit-2026-record-number-of-investors/",
+-  "beat": "The summit",
+-  "group": "discovery leads",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-11-0100.json",
+-  "run": "2026-11-11-0100 (discovery workflow, leads from journalist-ai and journalist)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-11-0100.json"
+-    ]
+-  }
+-}
 diff --git a/data/evidence/x-ws-speakers-manus/capture.json b/data/evidence/x-ws-speakers-manus/capture.json
-index ba02f5e66..fa12eaea2 100644
+deleted file mode 100644
+index ba02f5e66..000000000
 --- a/data/evidence/x-ws-speakers-manus/capture.json
-+++ b/data/evidence/x-ws-speakers-manus/capture.json
-@@ -12,7 +12,7 @@
-     },
-     {
-       "as_listed": "Manus AI",
++++ /dev/null
+@@ -1,27 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-speakers-manus",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/speakers/",
+-  "beat": "The summit",
+-  "group": "discovery leads",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    },
+-    {
+-      "as_listed": "Manus AI",
 -      "ref": "company:manus-ai"
-+      "ref": "organisation:manus-ai"
-     }
-   ],
-   "desk_file": "desks/curator/2026-11-11-0200.json",
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-11-0200.json",
+-  "run": "2026-11-11-0200 (discovery workflow: connections, Europe and Portugal leads)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-11-0200.json"
+-    ]
+-  }
+-}
+diff --git a/data/evidence/x-ws-terms/capture.json b/data/evidence/x-ws-terms/capture.json
+deleted file mode 100644
+index 23f7b121a..000000000
+--- a/data/evidence/x-ws-terms/capture.json
++++ /dev/null
+@@ -1,23 +0,0 @@
+-{
+-  "$schema": "../../schemas/evidence.schema.json",
+-  "id": "x-ws-terms",
+-  "type": "evidence",
+-  "source_url": "https://websummit.com/terms-and-conditions/",
+-  "beat": "The summit",
+-  "group": "refunds",
+-  "names": [
+-    {
+-      "as_listed": "Web Summit",
+-      "ref": "organisation:web-summit"
+-    }
+-  ],
+-  "desk_file": "desks/curator/2026-11-10-2230.json",
+-  "run": "2026-11-10-2230 (commissioned via conductor.B, relaying Vicky relaying Dinis)",
+-  "by": "curator@PrompTugal.vicky",
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/curator/2026-11-10-2230.json"
+-    ]
+-  }
+-}
 diff --git a/data/matching.json b/data/matching.json
-index a38410d71..874f575a0 100644
+index a38410d71..34a6009c9 100644
 --- a/data/matching.json
 +++ b/data/matching.json
 @@ -9,7 +9,7 @@
@@ -17412,31 +18372,52 @@ index a38410d71..874f575a0 100644
        }
      ],
      "unmatched": [
-@@ -550,6 +214,11 @@
-         "ref": "organisation:claude-code",
-         "count": 2
+@@ -440,11 +104,6 @@
+         "ref": "organisation:administracao-central-do-sistema-de-saude",
+         "count": 1
        },
-+      {
-+        "as_listed": "Cloudflare",
-+        "ref": "organisation:cloudflare",
-+        "count": 2
-+      },
+-      {
+-        "as_listed": "AgiBot",
+-        "ref": "organisation:agibot",
+-        "count": 2
+-      },
        {
-         "as_listed": "Coda",
-         "ref": "organisation:coda",
-@@ -660,6 +329,11 @@
-         "ref": "organisation:european-parliament",
-         "count": 2
+         "as_listed": "AgroGrINTech",
+         "ref": "organisation:agrogrintech",
+@@ -495,11 +154,6 @@
+         "ref": "organisation:armilar-venture-partners",
+         "count": 3
        },
-+      {
-+        "as_listed": "Eversec Technology",
-+        "ref": "organisation:eversec-technology",
-+        "count": 1
-+      },
+-      {
+-        "as_listed": "Bagel Labs",
+-        "ref": "organisation:bagel-labs",
+-        "count": 1
+-      },
        {
-         "as_listed": "Explorer Investments",
-         "ref": "organisation:explorer-investments",
-@@ -720,6 +394,11 @@
+         "as_listed": "Banco Português de Fomento",
+         "ref": "organisation:banco-portugues-de-fomento",
+@@ -538,7 +192,7 @@
+       {
+         "as_listed": "Carris",
+         "ref": "organisation:carris",
+-        "count": 6
++        "count": 5
+       },
+       {
+         "as_listed": "Center for Responsible AI",
+@@ -690,11 +344,6 @@
+         "ref": "organisation:fundacao-santander",
+         "count": 1
+       },
+-      {
+-        "as_listed": "Galbot",
+-        "ref": "organisation:galbot",
+-        "count": 2
+-      },
+       {
+         "as_listed": "Galp",
+         "ref": "organisation:galp",
+@@ -720,6 +369,11 @@
          "ref": "organisation:google",
          "count": 1
        },
@@ -17448,7 +18429,7 @@ index a38410d71..874f575a0 100644
        {
          "as_listed": "Government of Portugal",
          "ref": "organisation:government-of-portugal",
-@@ -750,6 +429,11 @@
+@@ -750,6 +404,11 @@
          "ref": "organisation:humanos",
          "count": 2
        },
@@ -17460,263 +18441,684 @@ index a38410d71..874f575a0 100644
        {
          "as_listed": "INESC-ID",
          "ref": "organisation:inesc-id",
-@@ -845,6 +529,11 @@
-         "ref": "organisation:lovable",
-         "count": 2
+@@ -820,11 +479,6 @@
+         "ref": "organisation:junta-de-freguesia-do-parque-das-nacoes",
+         "count": 1
        },
-+      {
+-      {
+-        "as_listed": "Kamino",
+-        "ref": "organisation:kamino",
+-        "count": 1
+-      },
+       {
+         "as_listed": "Keel",
+         "ref": "organisation:keel",
+@@ -843,22 +497,17 @@
+       {
+         "as_listed": "Lovable",
+         "ref": "organisation:lovable",
+-        "count": 2
+-      },
+-      {
+-        "as_listed": "Metropolitano de Lisboa",
+-        "ref": "organisation:metropolitano-de-lisboa",
+-        "count": 4
++        "count": 1
+       },
+       {
+-        "as_listed": "MiniMax",
+-        "ref": "organisation:minimax",
+-        "count": 2
 +        "as_listed": "Manus AI",
 +        "ref": "organisation:manus-ai",
-+        "count": 4
-+      },
++        "count": 1
+       },
        {
-         "as_listed": "Metropolitano de Lisboa",
-         "ref": "organisation:metropolitano-de-lisboa",
-@@ -980,6 +669,11 @@
-         "ref": "organisation:rtbeamtech",
+-        "as_listed": "ModelBest",
+-        "ref": "organisation:modelbest",
+-        "count": 2
++        "as_listed": "Metropolitano de Lisboa",
++        "ref": "organisation:metropolitano-de-lisboa",
++        "count": 3
+       },
+       {
+         "as_listed": "Moola",
+@@ -925,11 +574,6 @@
+         "ref": "organisation:pep4fish",
          "count": 1
        },
-+      {
-+        "as_listed": "Replit",
-+        "ref": "organisation:replit",
-+        "count": 2
-+      },
+-      {
+-        "as_listed": "Pony.ai",
+-        "ref": "organisation:pony-ai",
+-        "count": 2
+-      },
        {
-         "as_listed": "RipeNew",
+         "as_listed": "Portugal Startup News",
+         "ref": "organisation:portugal-startup-news",
+@@ -985,11 +629,6 @@
          "ref": "organisation:ripenew",
-@@ -1175,6 +869,11 @@
-         "ref": "organisation:xynova",
          "count": 1
        },
-+      {
-+        "as_listed": "You.com",
-+        "ref": "organisation:you-com",
-+        "count": 2
-+      },
+-      {
+-        "as_listed": "Rokid",
+-        "ref": "organisation:rokid",
+-        "count": 2
+-      },
+       {
+         "as_listed": "Rows",
+         "ref": "organisation:rows",
+@@ -1065,11 +704,6 @@
+         "ref": "organisation:talkdesk",
+         "count": 1
+       },
+-      {
+-        "as_listed": "Tencent",
+-        "ref": "organisation:tencent",
+-        "count": 2
+-      },
+       {
+         "as_listed": "Testwaves",
+         "ref": "organisation:testwaves",
+@@ -1110,21 +744,11 @@
+         "ref": "organisation:unbabel",
+         "count": 2
+       },
+-      {
+-        "as_listed": "Unframe",
+-        "ref": "organisation:unframe",
+-        "count": 1
+-      },
+       {
+         "as_listed": "Unicorn Factory Lisboa",
+         "ref": "organisation:unicorn-factory-lisboa",
+         "count": 2
+       },
+-      {
+-        "as_listed": "Unitree",
+-        "ref": "organisation:unitree",
+-        "count": 2
+-      },
+       {
+         "as_listed": "Universidade de Lisboa (ULisboa)",
+         "ref": "organisation:universidade-de-lisboa",
+@@ -1148,33 +772,13 @@
+       {
+         "as_listed": "Web Summit",
+         "ref": "organisation:web-summit",
+-        "count": 42
++        "count": 11
+       },
+       {
+         "as_listed": "William Fry",
+         "ref": "organisation:william-fry",
+         "count": 2
+       },
+-      {
+-        "as_listed": "Xiaomi",
+-        "ref": "organisation:xiaomi",
+-        "count": 2
+-      },
+-      {
+-        "as_listed": "Xpeng",
+-        "ref": "organisation:xpeng",
+-        "count": 1
+-      },
+-      {
+-        "as_listed": "Xpeng Aridge",
+-        "ref": "organisation:xpeng-aridge",
+-        "count": 1
+-      },
+-      {
+-        "as_listed": "Xynova",
+-        "ref": "organisation:xynova",
+-        "count": 1
+-      },
        {
          "as_listed": "Zalando",
          "ref": "organisation:zalando",
-diff --git a/data/organisations/cloudflare/organisation.json b/data/organisations/cloudflare/organisation.json
-new file mode 100644
-index 000000000..0a1a36bc5
---- /dev/null
-+++ b/data/organisations/cloudflare/organisation.json
-@@ -0,0 +1,25 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
-+  "id": "cloudflare",
-+  "type": "organisation",
-+  "name": "Cloudflare",
-+  "names_as_listed": [
-+    "Cloudflare"
-+  ],
-+  "sources": [
-+    {
-+      "url": "https://websummit.com/speakers/",
-+      "read_at": "2026-11-05T11:45Z",
-+      "by": "curator@web-summit.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/eversec-technology/organisation.json b/data/organisations/eversec-technology/organisation.json
-new file mode 100644
-index 000000000..73568301b
---- /dev/null
-+++ b/data/organisations/eversec-technology/organisation.json
-@@ -0,0 +1,25 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
-+  "id": "eversec-technology",
-+  "type": "organisation",
-+  "name": "Eversec Technology",
-+  "names_as_listed": [
-+    "Eversec Technology"
-+  ],
-+  "sources": [
-+    {
-+      "url": "https://websummit.com/speakers/",
-+      "read_at": "2026-11-08T10:45Z",
-+      "by": "curator@PrompTugal.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/google-cloud/organisation.json b/data/organisations/google-cloud/organisation.json
-new file mode 100644
-index 000000000..42c2d75e0
---- /dev/null
+@@ -1209,11 +813,6 @@
+         "as_listed": "national health service",
+         "ref": "organisation:national-health-service",
+         "count": 6
+-      },
+-      {
+-        "as_listed": "norriv",
+-        "ref": "organisation:norriv",
+-        "count": 1
+       }
+     ]
+   },
+diff --git a/data/organisations/agibot/organisation.json b/data/organisations/agibot/organisation.json
+deleted file mode 100644
+index e2c75be51..000000000
+--- a/data/organisations/agibot/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "agibot",
+-  "type": "organisation",
+-  "name": "AgiBot",
+-  "names_as_listed": [
+-    "AgiBot"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/bagel-labs/organisation.json b/data/organisations/bagel-labs/organisation.json
+deleted file mode 100644
+index b724579b1..000000000
+--- a/data/organisations/bagel-labs/organisation.json
++++ /dev/null
+@@ -1,24 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "bagel-labs",
+-  "type": "organisation",
+-  "name": "Bagel Labs",
+-  "names_as_listed": [
+-    "Bagel Labs"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/sessions/lis26/1b2f3f6c-8bf5-4ef8-9b45-41716bf85c15/breakout-startups/",
+-      "by": "curator@PrompTugal.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/carris/organisation.json b/data/organisations/carris/organisation.json
+index e0e5c0bb4..93f92ea01 100644
+--- a/data/organisations/carris/organisation.json
++++ b/data/organisations/carris/organisation.json
+@@ -19,12 +19,6 @@
+       "by": "curator@web-summit.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     },
+-    {
+-      "url": "https://websummit.com/essentials/the-city/",
+-      "read_at": "2026-11-04T19:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    },
+     {
+       "url": "https://www.carris.pt/viaje/alteracoes-de-servico/alerta-circulacao/",
+       "by": "curator@PrompTugal.vicky",
+diff --git a/data/organisations/galbot/organisation.json b/data/organisations/galbot/organisation.json
+deleted file mode 100644
+index 3646f5847..000000000
+--- a/data/organisations/galbot/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "galbot",
+-  "type": "organisation",
+-  "name": "Galbot",
+-  "names_as_listed": [
+-    "Galbot"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/xpeng-aridge/organisation.json b/data/organisations/google-cloud/organisation.json
+similarity index 72%
+rename from data/organisations/xpeng-aridge/organisation.json
+rename to data/organisations/google-cloud/organisation.json
+index ee68fae10..42c2d75e0 100644
+--- a/data/organisations/xpeng-aridge/organisation.json
 +++ b/data/organisations/google-cloud/organisation.json
-@@ -0,0 +1,24 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
+@@ -1,15 +1,14 @@
+ {
+   "$schema": "../../schemas/organisation.schema.json",
+-  "id": "xpeng-aridge",
 +  "id": "google-cloud",
-+  "type": "organisation",
+   "type": "organisation",
+-  "name": "Xpeng Aridge",
 +  "name": "Google Cloud",
-+  "names_as_listed": [
+   "names_as_listed": [
+-    "Xpeng Aridge"
 +    "Google Cloud"
-+  ],
-+  "sources": [
-+    {
+   ],
+   "sources": [
+     {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-08T10:45Z",
 +      "url": "https://cloud.google.com/vertex-ai/generative-ai/sla",
-+      "by": "curator@PrompTugal.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/ibm/organisation.json b/data/organisations/ibm/organisation.json
-new file mode 100644
-index 000000000..240b72615
---- /dev/null
+       "by": "curator@PrompTugal.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     }
+diff --git a/data/organisations/norriv/organisation.json b/data/organisations/ibm/organisation.json
+similarity index 67%
+rename from data/organisations/norriv/organisation.json
+rename to data/organisations/ibm/organisation.json
+index 8a3ad719c..240b72615 100644
+--- a/data/organisations/norriv/organisation.json
 +++ b/data/organisations/ibm/organisation.json
-@@ -0,0 +1,25 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
+@@ -1,14 +1,15 @@
+ {
+   "$schema": "../../schemas/organisation.schema.json",
+-  "id": "norriv",
 +  "id": "ibm",
-+  "type": "organisation",
+   "type": "organisation",
+-  "name": "norriv",
 +  "name": "IBM",
-+  "names_as_listed": [
+   "names_as_listed": [
+-    "norriv"
 +    "IBM"
-+  ],
-+  "sources": [
-+    {
+   ],
+   "sources": [
+     {
+-      "url": "https://websummit.com/sessions/lis26/1b2f3f6c-8bf5-4ef8-9b45-41716bf85c15/breakout-startups/",
 +      "url": "https://newsroom.ibm.com/blog-ibm-sports-tech-startup-challenge-culminates-at-web-summit-lisbon-2026",
 +      "read_at": "2026-11-09T10:45Z",
-+      "by": "curator@PrompTugal.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/manus-ai/organisation.json b/data/organisations/manus-ai/organisation.json
-new file mode 100644
-index 000000000..3295d98e3
---- /dev/null
+       "by": "curator@PrompTugal.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     }
+diff --git a/data/organisations/kamino/organisation.json b/data/organisations/kamino/organisation.json
+deleted file mode 100644
+index 5f493fe2c..000000000
+--- a/data/organisations/kamino/organisation.json
++++ /dev/null
+@@ -1,24 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "kamino",
+-  "type": "organisation",
+-  "name": "Kamino",
+-  "names_as_listed": [
+-    "Kamino"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/sessions/lis26/1b2f3f6c-8bf5-4ef8-9b45-41716bf85c15/breakout-startups/",
+-      "by": "curator@PrompTugal.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/lovable/organisation.json b/data/organisations/lovable/organisation.json
+index eb8ad8a10..3d5f4daf3 100644
+--- a/data/organisations/lovable/organisation.json
++++ b/data/organisations/lovable/organisation.json
+@@ -11,11 +11,6 @@
+       "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
+       "by": "curator@PrompTugal.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+-    },
+-    {
+-      "url": "https://websummit.com/sessions/lis26/391103b5-871a-4a6a-9763-4c3c2b588610/the-future-of-ai/",
+-      "by": "curator@PrompTugal.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+     }
+   ],
+   "derived": {
+diff --git a/data/organisations/xynova/organisation.json b/data/organisations/manus-ai/organisation.json
+similarity index 75%
+rename from data/organisations/xynova/organisation.json
+rename to data/organisations/manus-ai/organisation.json
+index de874faf9..5aa125d8b 100644
+--- a/data/organisations/xynova/organisation.json
 +++ b/data/organisations/manus-ai/organisation.json
-@@ -0,0 +1,30 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
+@@ -1,15 +1,14 @@
+ {
+   "$schema": "../../schemas/organisation.schema.json",
+-  "id": "xynova",
 +  "id": "manus-ai",
-+  "type": "organisation",
+   "type": "organisation",
+-  "name": "Xynova",
 +  "name": "Manus AI",
-+  "names_as_listed": [
+   "names_as_listed": [
+-    "Xynova"
 +    "Manus AI"
-+  ],
-+  "sources": [
-+    {
+   ],
+   "sources": [
+     {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-08T10:45Z",
 +      "url": "https://manus.im/blog/introducing-manus-2-0",
-+      "by": "curator@PrompTugal.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    },
-+    {
-+      "url": "https://websummit.com/speakers/",
-+      "read_at": "2026-11-05T11:45Z",
-+      "by": "curator@web-summit.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/replit/organisation.json b/data/organisations/replit/organisation.json
-new file mode 100644
-index 000000000..372712915
---- /dev/null
-+++ b/data/organisations/replit/organisation.json
-@@ -0,0 +1,25 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
-+  "id": "replit",
-+  "type": "organisation",
-+  "name": "Replit",
-+  "names_as_listed": [
-+    "Replit"
-+  ],
-+  "sources": [
-+    {
-+      "url": "https://websummit.com/speakers/",
-+      "read_at": "2026-11-05T11:45Z",
-+      "by": "curator@web-summit.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
-diff --git a/data/organisations/you-com/organisation.json b/data/organisations/you-com/organisation.json
-new file mode 100644
-index 000000000..9f26a37cf
---- /dev/null
-+++ b/data/organisations/you-com/organisation.json
-@@ -0,0 +1,25 @@
-+{
-+  "$schema": "../../schemas/organisation.schema.json",
-+  "id": "you-com",
-+  "type": "organisation",
-+  "name": "You.com",
-+  "names_as_listed": [
-+    "You.com"
-+  ],
-+  "sources": [
-+    {
-+      "url": "https://websummit.com/speakers/",
-+      "read_at": "2026-11-05T11:45Z",
-+      "by": "curator@web-summit.vicky",
-+      "how": "named in a research capture, as the curator mapped it"
-+    }
-+  ],
-+  "derived": {
-+    "by": "newsroom/tools/derive.mjs",
-+    "from": [
-+      "desks/programme/agenda.json",
-+      "desks/curator/",
-+      "data/companies/"
-+    ]
-+  }
-+}
+       "by": "curator@PrompTugal.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     }
+diff --git a/data/organisations/metropolitano-de-lisboa/organisation.json b/data/organisations/metropolitano-de-lisboa/organisation.json
+index dbb953b75..97f59a7a0 100644
+--- a/data/organisations/metropolitano-de-lisboa/organisation.json
++++ b/data/organisations/metropolitano-de-lisboa/organisation.json
+@@ -19,12 +19,6 @@
+       "by": "curator@web-summit.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     },
+-    {
+-      "url": "https://websummit.com/essentials/the-city/",
+-      "read_at": "2026-11-04T19:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    },
+     {
+       "url": "https://www.metrolisboa.pt/2026/11/02/passe-de-transporte-para-web-summit/",
+       "read_at": "2026-11-04T19:45Z",
+diff --git a/data/organisations/minimax/organisation.json b/data/organisations/minimax/organisation.json
+deleted file mode 100644
+index 73c44c3fb..000000000
+--- a/data/organisations/minimax/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "minimax",
+-  "type": "organisation",
+-  "name": "MiniMax",
+-  "names_as_listed": [
+-    "MiniMax"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/modelbest/organisation.json b/data/organisations/modelbest/organisation.json
+deleted file mode 100644
+index 64702c546..000000000
+--- a/data/organisations/modelbest/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "modelbest",
+-  "type": "organisation",
+-  "name": "ModelBest",
+-  "names_as_listed": [
+-    "ModelBest"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/pony-ai/organisation.json b/data/organisations/pony-ai/organisation.json
+deleted file mode 100644
+index 0d80cf820..000000000
+--- a/data/organisations/pony-ai/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "pony-ai",
+-  "type": "organisation",
+-  "name": "Pony.ai",
+-  "names_as_listed": [
+-    "Pony.ai"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/rokid/organisation.json b/data/organisations/rokid/organisation.json
+deleted file mode 100644
+index 30f6fc767..000000000
+--- a/data/organisations/rokid/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "rokid",
+-  "type": "organisation",
+-  "name": "Rokid",
+-  "names_as_listed": [
+-    "Rokid"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/tencent/organisation.json b/data/organisations/tencent/organisation.json
+deleted file mode 100644
+index a35c485e6..000000000
+--- a/data/organisations/tencent/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "tencent",
+-  "type": "organisation",
+-  "name": "Tencent",
+-  "names_as_listed": [
+-    "Tencent"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/unframe/organisation.json b/data/organisations/unframe/organisation.json
+deleted file mode 100644
+index f40b12bc7..000000000
+--- a/data/organisations/unframe/organisation.json
++++ /dev/null
+@@ -1,24 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "unframe",
+-  "type": "organisation",
+-  "name": "Unframe",
+-  "names_as_listed": [
+-    "Unframe"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/sessions/lis26/1b2f3f6c-8bf5-4ef8-9b45-41716bf85c15/breakout-startups/",
+-      "by": "curator@PrompTugal.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/unitree/organisation.json b/data/organisations/unitree/organisation.json
+deleted file mode 100644
+index 81140fbae..000000000
+--- a/data/organisations/unitree/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "unitree",
+-  "type": "organisation",
+-  "name": "Unitree",
+-  "names_as_listed": [
+-    "Unitree"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/xiaomi/organisation.json b/data/organisations/xiaomi/organisation.json
+deleted file mode 100644
+index 4bc2b493d..000000000
+--- a/data/organisations/xiaomi/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "xiaomi",
+-  "type": "organisation",
+-  "name": "Xiaomi",
+-  "names_as_listed": [
+-    "Xiaomi"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
+diff --git a/data/organisations/xpeng/organisation.json b/data/organisations/xpeng/organisation.json
+deleted file mode 100644
+index 48fa33038..000000000
+--- a/data/organisations/xpeng/organisation.json
++++ /dev/null
+@@ -1,25 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "xpeng",
+-  "type": "organisation",
+-  "name": "Xpeng",
+-  "names_as_listed": [
+-    "Xpeng"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/speakers/",
+-      "read_at": "2026-11-05T11:45Z",
+-      "by": "curator@web-summit.vicky",
+-      "how": "named in a research capture, as the curator mapped it"
+-    }
+-  ],
+-  "derived": {
+-    "by": "newsroom/tools/derive.mjs",
+-    "from": [
+-      "desks/programme/agenda.json",
+-      "desks/curator/",
+-      "data/companies/"
+-    ]
+-  }
+-}
 diff --git a/data/people/ali-partovi/person.json b/data/people/ali-partovi/person.json
 deleted file mode 100644
 index 3bdd818ed..000000000
@@ -19526,11 +20928,403 @@ index 0a8261452..631adf9b9 100644
      "field_sources",
      "aliases",
      "from"
+diff --git a/data/stories/S1/story.json b/data/stories/S1/story.json
+index ef71c3cfb..f6abd7622 100644
+--- a/data/stories/S1/story.json
++++ b/data/stories/S1/story.json
+@@ -7,12 +7,6 @@
+   "topic": "topic:the-summit",
+   "status": "published",
+   "rests_on": [
+-    "evidence:r1255-01",
+-    "evidence:r1255-02",
+-    "evidence:r1255-03",
+-    "evidence:r1255-04",
+-    "evidence:r1255-05",
+-    "evidence:r1255-08",
+     "evidence:v-metro-web-summit-transport-pass",
+     "evidence:v-metro-web-summit-service"
+   ],
+diff --git a/data/stories/S12/story.json b/data/stories/S12/story.json
+index 07a329c7e..ade263854 100644
+--- a/data/stories/S12/story.json
++++ b/data/stories/S12/story.json
+@@ -7,7 +7,6 @@
+   "topic": "topic:the-summit",
+   "status": "held",
+   "rests_on": [
+-    "evidence:v-websummit-speakers",
+     "evidence:v-tecnico-web-summit-2026"
+   ],
+   "desk_files": [
+diff --git a/data/stories/S15/story.json b/data/stories/S15/story.json
+index 58ca9d180..c5e069016 100644
+--- a/data/stories/S15/story.json
++++ b/data/stories/S15/story.json
+@@ -7,7 +7,6 @@
+   "topic": "topic:the-summit",
+   "status": "published",
+   "rests_on": [
+-    "evidence:v-websummit-speakers",
+     "evidence:v-tecnico-web-summit-2026"
+   ],
+   "desk_files": [
+diff --git a/data/stories/S18/story.json b/data/stories/S18/story.json
+index f71bff3ce..e55529c50 100644
+--- a/data/stories/S18/story.json
++++ b/data/stories/S18/story.json
+@@ -8,7 +8,6 @@
+   "status": "published",
+   "rests_on": [
+     "evidence:r1546-01",
+-    "evidence:r1255-08",
+     "evidence:v-ulisboa-web-summit-2026",
+     "evidence:v-tecnico-web-summit-2026"
+   ],
+diff --git a/data/stories/S28/claims.json b/data/stories/S28/claims.json
+index c09f8c7d8..e43591c8e 100644
+--- a/data/stories/S28/claims.json
++++ b/data/stories/S28/claims.json
+@@ -33,9 +33,7 @@
+       "source": "minimax-home",
+       "quote": "MiniMax develops a family of proprietary foundation models across text and multimodal capabilities.",
+       "read_on": "2026-11-11",
+-      "about": [
+-        "organisation:minimax"
+-      ]
++      "about": []
+     },
+     {
+       "id": "c04",
+@@ -44,9 +42,7 @@
+       "source": "minimax-home",
+       "quote": "we offer AI-native products, including MiniMax Code and MiniMax Design",
+       "read_on": "2026-11-11",
+-      "about": [
+-        "organisation:minimax"
+-      ]
++      "about": []
+     },
+     {
+       "id": "c05",
+@@ -55,9 +51,7 @@
+       "source": "minimax-home",
+       "quote": "300 M+ Global Individual Users",
+       "read_on": "2026-11-11",
+-      "about": [
+-        "organisation:minimax"
+-      ]
++      "about": []
+     },
+     {
+       "id": "c06",
+@@ -66,9 +60,7 @@
+       "source": "modelbest-home",
+       "quote": "The MiniCPM® edge model series is a world-leading, lightweight, and high-performance LLM.",
+       "read_on": "2026-11-11",
+-      "about": [
+-        "organisation:modelbest"
+-      ]
++      "about": []
+     },
+     {
+       "id": "c07",
+@@ -77,9 +69,7 @@
+       "source": "modelbest-home",
+       "quote": "MiniCPM Inside Phones MiniCPM Inside AIPC MiniCPM Inside Intelligent Cabins MiniCPM Inside Embodied Robots MiniCPM Inside Wearable Devices",
+       "read_on": "2026-11-11",
+-      "about": [
+-        "organisation:modelbest"
+-      ]
++      "about": []
+     },
+     {
+       "id": "c08",
+@@ -115,4 +105,4 @@
+       ]
+     }
+   ]
+-}
+\ No newline at end of file
++}
+diff --git a/data/stories/S28/entities.json b/data/stories/S28/entities.json
+index cb67d3ccc..16786faaa 100644
+--- a/data/stories/S28/entities.json
++++ b/data/stories/S28/entities.json
+@@ -20,22 +20,6 @@
+         "manus-home"
+       ]
+     },
+-    {
+-      "ref": "organisation:minimax",
+-      "label": "MiniMax",
+-      "kind": "organisation",
+-      "sources": [
+-        "minimax-home"
+-      ]
+-    },
+-    {
+-      "ref": "organisation:modelbest",
+-      "label": "ModelBest",
+-      "kind": "organisation",
+-      "sources": [
+-        "modelbest-home"
+-      ]
+-    },
+     {
+       "ref": "company:you-com",
+       "label": "You.com",
+@@ -45,4 +29,4 @@
+       ]
+     }
+   ]
+-}
+\ No newline at end of file
++}
+diff --git a/data/stories/S28/story.json b/data/stories/S28/story.json
+index 07554eb32..bcdc9f983 100644
+--- a/data/stories/S28/story.json
++++ b/data/stories/S28/story.json
+@@ -6,9 +6,7 @@
+   "beat": "Connections: the summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:v-websummit-speakers-by-theme"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-08-1045.json"
+   ],
+diff --git a/data/stories/S29/story.json b/data/stories/S29/story.json
+index 88a637574..c6489a161 100644
+--- a/data/stories/S29/story.json
++++ b/data/stories/S29/story.json
+@@ -6,9 +6,7 @@
+   "beat": "AI and robotics",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:v-websummit-featured-startups-p1"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-08-1845.json"
+   ],
+diff --git a/data/stories/S30/story.json b/data/stories/S30/story.json
+index 78b05bd91..2f8be35cd 100644
+--- a/data/stories/S30/story.json
++++ b/data/stories/S30/story.json
+@@ -6,9 +6,7 @@
+   "beat": "Connections: the summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:v-websummit-featured-startups-p1"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-08-1845.json"
+   ],
+diff --git a/data/stories/S35/story.json b/data/stories/S35/story.json
+index 6c493d03c..60c4bd86c 100644
+--- a/data/stories/S35/story.json
++++ b/data/stories/S35/story.json
+@@ -6,13 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:v-session-spotlight-paraiba-press",
+-    "evidence:v-session-ceo-press-conference",
+-    "evidence:v-session-discord-lisbon-press",
+-    "evidence:v-session-unicorn-factory-scaleups-press",
+-    "evidence:v-session-road-2-web-summit-winner-press"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-09-1850.json"
+   ],
+diff --git a/data/stories/S36/story.json b/data/stories/S36/story.json
+index 58f585013..e43d51cfc 100644
+--- a/data/stories/S36/story.json
++++ b/data/stories/S36/story.json
+@@ -6,13 +6,7 @@
+   "beat": "Portugal",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:v-session-startup-portugal-guide",
+-    "evidence:v-session-founders-in-portugal-meetup",
+-    "evidence:v-session-discord-lisbon-press",
+-    "evidence:v-session-unicorn-factory-scaleups-press",
+-    "evidence:v-session-road-2-web-summit-winner-press"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-09-1850.json"
+   ],
+diff --git a/data/stories/S40/story.json b/data/stories/S40/story.json
+index 3488223b5..2a30caa23 100644
+--- a/data/stories/S40/story.json
++++ b/data/stories/S40/story.json
+@@ -7,8 +7,7 @@
+   "topic": null,
+   "status": "published",
+   "rests_on": [
+-    "evidence:v-gravitee-agent-security-report",
+-    "evidence:v-session-gravitee-press"
++    "evidence:v-gravitee-agent-security-report"
+   ],
+   "desk_files": [
+     "desks/curator/2026-11-10-0110.json"
+diff --git a/data/stories/S42/story.json b/data/stories/S42/story.json
+index ce7dcb9ae..8e3b8d105 100644
+--- a/data/stories/S42/story.json
++++ b/data/stories/S42/story.json
+@@ -7,8 +7,7 @@
+   "topic": null,
+   "status": "published",
+   "rests_on": [
+-    "evidence:x-lovable-blog",
+-    "evidence:x-websummit-future-of-ai"
++    "evidence:x-lovable-blog"
+   ],
+   "desk_files": [
+     "desks/curator/2026-11-10-1410.json"
+diff --git a/data/stories/S44/story.json b/data/stories/S44/story.json
+index 39780ec2f..87d441233 100644
+--- a/data/stories/S44/story.json
++++ b/data/stories/S44/story.json
+@@ -6,9 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "review",
+-  "rests_on": [
+-    "evidence:x-ws-event-update"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-10-2050.json"
+   ],
+diff --git a/data/stories/S45/story.json b/data/stories/S45/story.json
+index 0546553ad..36c3273e5 100644
+--- a/data/stories/S45/story.json
++++ b/data/stories/S45/story.json
+@@ -6,10 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:x-ws-event-update-refunds",
+-    "evidence:x-ws-terms"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-10-2230.json"
+   ],
+diff --git a/data/stories/S47/story.json b/data/stories/S47/story.json
+index 66fd7b88a..6e4a004da 100644
+--- a/data/stories/S47/story.json
++++ b/data/stories/S47/story.json
+@@ -6,9 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "review",
+-  "rests_on": [
+-    "evidence:x-ws-final-figures"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-11-0100.json"
+   ],
+diff --git a/data/stories/S48/story.json b/data/stories/S48/story.json
+index 22ff053e7..5961b14ad 100644
+--- a/data/stories/S48/story.json
++++ b/data/stories/S48/story.json
+@@ -7,8 +7,7 @@
+   "topic": null,
+   "status": "published",
+   "rests_on": [
+-    "evidence:x-manus-2-0",
+-    "evidence:x-ws-speakers-manus"
++    "evidence:x-manus-2-0"
+   ],
+   "desk_files": [
+     "desks/curator/2026-11-11-0200.json"
+diff --git a/data/stories/S5/story.json b/data/stories/S5/story.json
+index cc5abb90e..220a51b3a 100644
+--- a/data/stories/S5/story.json
++++ b/data/stories/S5/story.json
+@@ -7,9 +7,6 @@
+   "topic": "topic:announcements",
+   "status": "published",
+   "rests_on": [
+-    "evidence:r1255-09",
+-    "evidence:r1255-07",
+-    "evidence:r1255-11",
+     "evidence:v-apexbrasil-delegation"
+   ],
+   "desk_files": [
+diff --git a/data/stories/S54/story.json b/data/stories/S54/story.json
+index 0ae91f304..f2f47fe72 100644
+--- a/data/stories/S54/story.json
++++ b/data/stories/S54/story.json
+@@ -6,9 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:x-ws-breakout-startups"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-11-0600.json"
+   ],
+diff --git a/data/stories/S58/story.json b/data/stories/S58/story.json
+index ff6b741f9..bc5e04b79 100644
+--- a/data/stories/S58/story.json
++++ b/data/stories/S58/story.json
+@@ -6,9 +6,7 @@
+   "beat": "The summit",
+   "topic": null,
+   "status": "published",
+-  "rests_on": [
+-    "evidence:x-web-summit-thursday-facts"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-11-2030.json"
+   ],
+diff --git a/data/stories/S6/story.json b/data/stories/S6/story.json
+index 9af988bca..b6ad8ed70 100644
+--- a/data/stories/S6/story.json
++++ b/data/stories/S6/story.json
+@@ -6,9 +6,7 @@
+   "beat": "announcements",
+   "topic": "topic:announcements",
+   "status": "published",
+-  "rests_on": [
+-    "evidence:r1546-03"
+-  ],
++  "rests_on": [],
+   "desk_files": [
+     "desks/curator/2026-11-04-1945.json"
+   ],
 diff --git a/data/websummit-only.json b/data/websummit-only.json
-index ca7f76d70..2e33bde45 100644
+index ca7f76d70..61c540992 100644
 --- a/data/websummit-only.json
 +++ b/data/websummit-only.json
-@@ -15,19 +15,19 @@
+@@ -8,26 +8,26 @@
+   "rule": "board/guidance/2026-11-11-only-websummit-sourced-comes-off.md",
+   "counts": {
+     "evidence": {
+-      "total": 158,
+-      "websummit_only": 31,
++      "total": 127,
++      "websummit_only": 0,
+       "other_source": 127,
+       "no_source": 0
      },
      "companies": {
        "total": 120,
@@ -19582,13 +21376,114 @@ index ca7f76d70..2e33bde45 100644
 -      "total": 358,
 -      "websummit_only": 18,
 -      "other_source": 340,
-+      "total": 365,
-+      "websummit_only": 22,
++      "total": 345,
++      "websummit_only": 2,
 +      "other_source": 343,
        "no_source": 0
      },
      "places": {
-@@ -174,7 +174,7 @@
+@@ -74,107 +74,13 @@
+       "no_source": 0
+     }
+   },
+-  "evidence": [
+-    {
+-      "evidence": "evidence:r1255-01"
+-    },
+-    {
+-      "evidence": "evidence:r1255-02"
+-    },
+-    {
+-      "evidence": "evidence:r1255-03"
+-    },
+-    {
+-      "evidence": "evidence:r1255-04"
+-    },
+-    {
+-      "evidence": "evidence:r1255-05"
+-    },
+-    {
+-      "evidence": "evidence:r1255-06"
+-    },
+-    {
+-      "evidence": "evidence:r1255-07"
+-    },
+-    {
+-      "evidence": "evidence:r1255-08"
+-    },
+-    {
+-      "evidence": "evidence:r1255-09"
+-    },
+-    {
+-      "evidence": "evidence:r1255-10"
+-    },
+-    {
+-      "evidence": "evidence:r1255-11"
+-    },
+-    {
+-      "evidence": "evidence:r1546-03"
+-    },
+-    {
+-      "evidence": "evidence:v-session-ceo-press-conference"
+-    },
+-    {
+-      "evidence": "evidence:v-session-discord-lisbon-press"
+-    },
+-    {
+-      "evidence": "evidence:v-session-founders-in-portugal-meetup"
+-    },
+-    {
+-      "evidence": "evidence:v-session-gravitee-press"
+-    },
+-    {
+-      "evidence": "evidence:v-session-road-2-web-summit-winner-press"
+-    },
+-    {
+-      "evidence": "evidence:v-session-spotlight-paraiba-press"
+-    },
+-    {
+-      "evidence": "evidence:v-session-startup-portugal-guide"
+-    },
+-    {
+-      "evidence": "evidence:v-session-unicorn-factory-scaleups-press"
+-    },
+-    {
+-      "evidence": "evidence:v-websummit-featured-startups-p1"
+-    },
+-    {
+-      "evidence": "evidence:v-websummit-speakers"
+-    },
+-    {
+-      "evidence": "evidence:v-websummit-speakers-by-theme"
+-    },
+-    {
+-      "evidence": "evidence:x-web-summit-thursday-facts"
+-    },
+-    {
+-      "evidence": "evidence:x-websummit-future-of-ai"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-breakout-startups"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-event-update"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-event-update-refunds"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-final-figures"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-speakers-manus"
+-    },
+-    {
+-      "evidence": "evidence:x-ws-terms"
+-    }
+-  ],
++  "evidence": [],
+   "companies": [
+     {
        "company": "company:1password",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19597,7 +21492,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1",
          "fl2",
-@@ -186,7 +186,7 @@
+@@ -186,7 +92,7 @@
        "company": "company:akamai",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19606,7 +21501,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1"
        ]
-@@ -195,7 +195,7 @@
+@@ -195,7 +101,7 @@
        "company": "company:cerebras",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19615,7 +21510,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -205,7 +205,7 @@
+@@ -205,7 +111,7 @@
        "company": "company:chatplace",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19624,7 +21519,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1"
        ]
-@@ -214,7 +214,7 @@
+@@ -214,7 +120,7 @@
        "company": "company:cnext",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19633,7 +21528,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1",
          "own1"
-@@ -224,7 +224,7 @@
+@@ -224,7 +130,7 @@
        "company": "company:datadog",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19642,7 +21537,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -234,7 +234,7 @@
+@@ -234,7 +140,7 @@
        "company": "company:elastic",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19651,7 +21546,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -244,14 +244,14 @@
+@@ -244,14 +150,14 @@
        "company": "company:eversec",
        "left_with_nothing": true,
        "facts_left": 0,
@@ -19668,7 +21563,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "own1"
        ]
-@@ -260,7 +260,7 @@
+@@ -260,7 +166,7 @@
        "company": "company:genspark",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19677,7 +21572,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "bo1"
        ]
-@@ -269,7 +269,7 @@
+@@ -269,7 +175,7 @@
        "company": "company:getvocal-ai",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19686,7 +21581,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "own1"
        ]
-@@ -278,7 +278,7 @@
+@@ -278,7 +184,7 @@
        "company": "company:ibm",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19695,7 +21590,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -288,7 +288,7 @@
+@@ -288,7 +194,7 @@
        "company": "company:keewano",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19704,7 +21599,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "own1"
        ]
-@@ -297,7 +297,7 @@
+@@ -297,7 +203,7 @@
        "company": "company:legalfly",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19713,7 +21608,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1",
          "own1"
-@@ -307,7 +307,7 @@
+@@ -307,7 +213,7 @@
        "company": "company:manageengine",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19722,7 +21617,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -317,7 +317,7 @@
+@@ -317,7 +223,7 @@
        "company": "company:mastra",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19731,7 +21626,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1"
        ]
-@@ -326,7 +326,7 @@
+@@ -326,7 +232,7 @@
        "company": "company:melious-ai",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19740,7 +21635,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "own1"
        ]
-@@ -335,28 +335,28 @@
+@@ -335,28 +241,28 @@
        "company": "company:nisos",
        "left_with_nothing": true,
        "facts_left": 0,
@@ -19773,7 +21668,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "own1",
          "vs1"
-@@ -366,7 +366,7 @@
+@@ -366,7 +272,7 @@
        "company": "company:primitive",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19782,7 +21677,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1"
        ]
-@@ -375,7 +375,7 @@
+@@ -375,7 +281,7 @@
        "company": "company:qase",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19791,7 +21686,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "fl1"
        ]
-@@ -384,7 +384,7 @@
+@@ -384,7 +290,7 @@
        "company": "company:runpod",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19800,7 +21695,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -394,7 +394,7 @@
+@@ -394,7 +300,7 @@
        "company": "company:twilio",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19809,7 +21704,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "bo1",
          "mp1",
-@@ -405,7 +405,7 @@
+@@ -405,7 +311,7 @@
        "company": "company:vtex",
        "left_with_nothing": false,
        "facts_left": 0,
@@ -19818,7 +21713,7 @@ index ca7f76d70..2e33bde45 100644
        "other_sources_on_file": [
          "mp1",
          "own1"
-@@ -415,4702 +415,83 @@
+@@ -415,4702 +321,23 @@
        "company": "company:whitespace",
        "left_with_nothing": true,
        "facts_left": 0,
@@ -20337,7 +22232,13 @@ index ca7f76d70..2e33bde45 100644
 -        "name"
 -      ]
 -    },
--    {
++  "company_fields": [],
++  "company_items": [],
++  "people": [],
++  "person_listings": [],
++  "events": [],
++  "organisations": [
+     {
 -      "company": "company:just-travel",
 -      "fields": [
 -        "attending",
@@ -20398,13 +22299,7 @@ index ca7f76d70..2e33bde45 100644
 -        "name"
 -      ]
 -    },
-+  "company_fields": [],
-+  "company_items": [],
-+  "people": [],
-+  "person_listings": [],
-+  "events": [],
-+  "organisations": [
-     {
+-    {
 -      "company": "company:ledger",
 -      "fields": [
 -        "attending",
@@ -20413,9 +22308,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:agibot"
-     },
-     {
+-    },
+-    {
 -      "company": "company:legalfly",
 -      "fields": [
 -        "attending",
@@ -20424,9 +22318,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:bagel-labs"
-     },
-     {
+-    },
+-    {
 -      "company": "company:legora",
 -      "fields": [
 -        "attending",
@@ -20435,9 +22328,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:cloudflare"
-     },
-     {
+-    },
+-    {
 -      "company": "company:linux-foundation-aaif",
 -      "fields": [
 -        "attending",
@@ -20446,9 +22338,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:eversec-technology"
-     },
-     {
+-    },
+-    {
 -      "company": "company:make",
 -      "fields": [
 -        "attending",
@@ -20457,9 +22348,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:galbot"
-     },
-     {
+-    },
+-    {
 -      "company": "company:manageengine",
 -      "fields": [
 -        "attending",
@@ -20468,18 +22358,15 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:google",
-+      "hand": true
-     },
-     {
+-    },
+-    {
 -      "company": "company:manus-ai",
 -      "fields": [
 -        "attending",
 -        "attending_as"
 -      ]
-+      "organisation": "organisation:kamino"
-     },
-     {
+-    },
+-    {
 -      "company": "company:mastra",
 -      "fields": [
 -        "attending",
@@ -20490,10 +22377,8 @@ index ca7f76d70..2e33bde45 100644
 -        "website",
 -        "what"
 -      ]
-+      "organisation": "organisation:microsoft",
-+      "hand": true
-     },
-     {
+-    },
+-    {
 -      "company": "company:melious-ai",
 -      "fields": [
 -        "attending",
@@ -20502,9 +22387,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:minimax"
-     },
-     {
+-    },
+-    {
 -      "company": "company:meo",
 -      "fields": [
 -        "attending",
@@ -20513,9 +22397,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:modelbest"
-     },
-     {
+-    },
+-    {
 -      "company": "company:mobile-brain",
 -      "fields": [
 -        "attending",
@@ -20524,9 +22407,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:norriv"
-     },
-     {
+-    },
+-    {
 -      "company": "company:naporta",
 -      "fields": [
 -        "attending",
@@ -20535,9 +22417,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:pony-ai"
-     },
-     {
+-    },
+-    {
 -      "company": "company:ncsc-uk",
 -      "fields": [
 -        "attending",
@@ -20546,17 +22427,15 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:replit"
-     },
-     {
+-    },
+-    {
 -      "company": "company:neo",
 -      "fields": [
 -        "attending",
 -        "attending_as"
 -      ]
-+      "organisation": "organisation:rokid"
-     },
-     {
+-    },
+-    {
 -      "company": "company:neo4j",
 -      "fields": [
 -        "attending",
@@ -20565,9 +22444,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:tencent"
-     },
-     {
+-    },
+-    {
 -      "company": "company:nisos",
 -      "fields": [
 -        "attending",
@@ -20578,9 +22456,8 @@ index ca7f76d70..2e33bde45 100644
 -        "website",
 -        "what"
 -      ]
-+      "organisation": "organisation:unframe"
-     },
-     {
+-    },
+-    {
 -      "company": "company:nordvpn",
 -      "fields": [
 -        "attending",
@@ -20589,9 +22466,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:unitree"
-     },
-     {
+-    },
+-    {
 -      "company": "company:ola-doutor",
 -      "fields": [
 -        "attending",
@@ -20600,9 +22476,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:xiaomi"
-     },
-     {
+-    },
+-    {
 -      "company": "company:open-vsx",
 -      "fields": [
 -        "attending",
@@ -20611,9 +22486,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:xpeng"
-     },
-     {
+-    },
+-    {
 -      "company": "company:orb",
 -      "fields": [
 -        "attending",
@@ -20622,9 +22496,8 @@ index ca7f76d70..2e33bde45 100644
 -        "country",
 -        "name"
 -      ]
-+      "organisation": "organisation:xpeng-aridge"
-     },
-     {
+-    },
+-    {
 -      "company": "company:persona",
 -      "fields": [
 -        "attending",
@@ -20635,9 +22508,8 @@ index ca7f76d70..2e33bde45 100644
 -        "website",
 -        "what"
 -      ]
-+      "organisation": "organisation:xynova"
-     },
-     {
+-    },
+-    {
 -      "company": "company:pitchbook",
 -      "fields": [
 -        "attending",
@@ -24508,10 +26380,12 @@ index ca7f76d70..2e33bde45 100644
 -    },
 -    {
 -      "organisation": "organisation:kamino"
--    },
--    {
--      "organisation": "organisation:microsoft",
--      "hand": true
++      "organisation": "organisation:google",
++      "hand": true
+     },
+     {
+       "organisation": "organisation:microsoft",
+       "hand": true
 -    },
 -    {
 -      "organisation": "organisation:minimax"
@@ -24548,7 +26422,30 @@ index ca7f76d70..2e33bde45 100644
 -    },
 -    {
 -      "organisation": "organisation:xynova"
-+      "organisation": "organisation:you-com"
      }
    ],
    "places": [
+diff --git a/newsroom/build/lib/derive.mjs b/newsroom/build/lib/derive.mjs
+index b929e7e8c..79812fb84 100644
+--- a/newsroom/build/lib/derive.mjs
++++ b/newsroom/build/lib/derive.mjs
+@@ -223,8 +223,9 @@ export function derive({ agenda, curator, companies, places, topics, handEvents,
+ 
+     // ---- the curator's captures and story candidates (later runs revise earlier ones)
+     const evidence = new Map(), stories = new Map()
++    const wsEvidence = new Set(curator.flatMap(f => (f.data.captures || []).filter(c => isWebSummit(c.source_url)).map(c => c.id)))
+     for (const f of curator) {
+-        for (const c of f.data.captures || []) {
++        for (const c of (f.data.captures || []).filter(c => !isWebSummit(c.source_url))) {   // a capture of a websummit.com page is not derived (11 Nov rule, D17), like an agenda item
+             const names = (c.names || []).map(n => {
+                 const ref = resolveOrg(n, { url: c.source_url, read_at: (String(f.data.run).match(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z/) || [null])[0], by: f.data.agent, how: "named in a research capture, as the curator mapped it" })
+                 ;(ref.startsWith('company:') ? report.evidence_names.matched : report.evidence_names.unmatched).push({ as_listed: n, ref, evidence: `evidence:${c.id}` })
+@@ -241,7 +242,7 @@ export function derive({ agenda, curator, companies, places, topics, handEvents,
+             const topic = topics.find(t => t.beat === s.beat)
+             stories.set(s.id, {
+                 id: s.id, type: 'story', title: s.title, beat: s.beat, topic: topic ? `topic:${topic.id}` : null, status: 'idea',
+-                rests_on: s.rests_on.map(r => `evidence:${r}`),
++                rests_on: s.rests_on.filter(r => !wsEvidence.has(r)).map(r => `evidence:${r}`),   // not the captures of websummit.com pages, which are not derived
+                 desk_files: [...(was ? was.desk_files : []), f.path],
+                 derived: { by: BY, from: [...(was ? was.derived.from : []), f.path] },
+             })
