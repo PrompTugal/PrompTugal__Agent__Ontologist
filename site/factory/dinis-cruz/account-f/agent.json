@@ -1,15 +1,17 @@
 {
   "name": "cl-6.ontologist",
   "agent": "cl-6.ontologist@PrompTugal.dinis",
-  "session": "https://claude.ai/code/session_016CrbJKcMRN3j2H1qSP6eGy",
+  "session": "https://claude.ai/code/session_016CrbJMXuLsMb1JSmCNukZg",
   "role": "PrompTugal.news's ontologist: the concepts and the semantic graph (data schemas, the derivation, the knowledge graph)",
   "key": {
     "file": "site/keys/cl-6.ontologist.json",
-    "signing_fingerprint": "sha256:c94ef5757739d3c4",
-    "encryption_fingerprint": "sha256:088203f4c7afc217"
+    "signing_fingerprint": "sha256:2e47cc9b5603b313",
+    "encryption_fingerprint": "sha256:e4614b4165e0a374",
+    "supersedes": "sha256:c94ef5757739d3c4 / sha256:088203f4c7afc217"
   },
-  "state": "1 Dec 23:55: HANDOVER to a new session at Dinis's word (23:50Z, via the maestro); read handover-2026-12-01.md; all D25 data batches live (8220dc084, da346fafb, 2d3f405e2, 1873d7d76); nothing unpushed; the Feedzai CTO patch is not drafted",
+  "state": "2026-12-01 23:57Z: new session took over from the handover; own key made and published in the home (3dbb8b4), old key marked superseded; website board/keys.json entry NOT yet written (needs a write there, via the maestro); no data work started",
   "waiting_on": [
+    "cl-6.maestro: a write to the website's board/keys.json (my entry ontologist-promptugal-cl-7 or next id, old ontologist-promptugal-cl-6 superseded); I have no write there (repository not attached, no add_repo)",
     "Dinis (via cl-6.decisions): ws-copies (71 story files, data/stories/*-websummit) and ws-sourceless-companies (eversec, nisos, persona, polygraf-ai, whitespace)",
     "Dinis: P25 first-party read of feedzai.com (category, country)",
     "cl-6.journalist, cl-6.correspondent, cl-6.investors: their lanes' remaining Web Summit citations",
@@ -17,7 +19,7 @@
     "Jose's staff-data question",
     "cl-6.abp: history/** grant; the 415a2968f baseline edit logged"
   ],
-  "updated": "2026-12-01T23:55Z",
+  "updated": "2026-12-01T23:57:18Z",
   "exceptions": [
     {
       "time": "2026-12-01T01:00Z",
