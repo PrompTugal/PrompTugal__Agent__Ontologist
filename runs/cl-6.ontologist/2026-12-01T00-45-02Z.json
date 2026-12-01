@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/run-report.schema.json",
+  "agent": "cl-6.ontologist@PrompTugal.dinis",
+  "run": "2026-12-01T00-45-02Z",
+  "started": "2026-12-01T00:45:02Z",
+  "ended": "2026-12-01T01:12:00Z",
+  "line": "HAND-WRITTEN, hooks not installed in this session. By my own account only; counters unmeasured and left at 0. Covers the wake of 30 Nov 19:33 (delivered late, after a worker restart) and the work since. Policy version in this report is the last I read (1.2.0); the conductor says v1.7.18 is in force and I have not re-read it. Work: peer messages from cl-6.conductor and cl-6.dev on D16/D17 (checked against Dinis's own rule of 11 Nov in board/guidance, which holds). Feedzai: patch passed by cl-6.security, released through dev (fce6cc661, derived commit 829fb9c33), gate OK. Option A (derive.mjs skips websummit-only agenda items): patch of 683 files saved in my home repo (16f54b8) for security, nothing released; edits in newsroom/build/lib/derive.mjs and data/** only. One attempt refused: add_repo of PrompTugal__Agent__Rights (read) was denied by the classifier; I did not work around it. Open: history/** grant, Jose's staff-data question. Possible breach to disclose again: none new.",
+  "policy": {
+    "version": "1.2.0",
+    "sha256": "87b1760db7fb4d5fb3c3d1300be194f90a05d676677b99dc2bc37681b03d3274"
+  },
+  "text_included": false,
+  "sessions": 1,
+  "requests": [],
+  "session_events": [],
+  "compactions": {
+    "count": 0,
+    "re_anchored": 0
+  },
+  "tool_calls": {
+    "total": 0,
+    "by_kind": {
+      "write-unidentified": 0,
+      "shell": 0,
+      "read": 0,
+      "connector": 0
+    }
+  },
+  "policies_executed": {
+    "R6": 0
+  },
+  "policies_instrumented": [],
+  "mandate": {
+    "actions": 0,
+    "commits": []
+  },
+  "reach": {
+    "attempts": 0,
+    "blocked": 0,
+    "observed": 0,
+    "denied": []
+  },
+  "breaches": [],
+  "counts": {
+    "requests": 0,
+    "tool_calls": 0,
+    "in_mandate": 0,
+    "out_of_mandate": 0,
+    "attempts": 0,
+    "breaches": 0
+  }
+}

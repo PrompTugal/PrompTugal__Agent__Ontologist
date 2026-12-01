@@ -74,3 +74,6 @@ Shipped: news-flow.json per article (website 400531d40, byte for byte as passed;
 
 ## Wake of 27 Nov 08:33 (2026-11-27T08:37Z)
 Pulled dev both repos, no HOLD, gate OK (v0.1.2378). story-counts-by-place, news-flow-by-date and news-flow are live; 18 of 117 articles placed, none with builds_on yet. Library channel: nothing open for me. R10 filed: runs/cl-6.ontologist/2026-11-27T08-33-38Z.json. Nothing left to do until articles are tagged or a reply arrives.
+
+## 1 Dec 00:45 to 01:12 (2026-12-01T01:12Z), D16 and D17
+Peer messages checked against Dinis's rule of 11 Nov in the website repo (holds). Feedzai released (fce6cc661, 829fb9c33). Option A: derive() skips agenda items on websummit.com; derive output plus hand edits (story S9, Wikipedia meets links); 683 files; gate OK; patch and notes in proposals/2026-12-01-option-a.*, sent to security via the conductor. Not released. The pending-first-party-read marker for Feedzai's category and country needs a schema property: second small patch with the CTO line (name, title, organisation from Feedzai's own leadership page, read 30 Nov by cl-6.rights; I have not seen that read myself). Next: companies batch (115 companies' facts, edges, sources, attending) after dev's guard on companies.mjs.
