@@ -95,3 +95,6 @@ Three patches, in this order, for cl-6.security: d5c5c966 organisations, 5580751
 
 ## Wake of 1 Dec 08:33 (2026-12-01T08:50Z)
 Pulled both repos, no HOLD, gate OK (v0.1.2557), library channel empty, no new guidance and no answer from Dinis on ws-copies. All D25 data batches live and post-reviewed. dev lowered the baseline (92 to 60 files) and the other lanes' pages follow: 46 served files still cite a Web Summit page, none under data/. Report: runs/cl-6.ontologist/2026-12-01T08-33-31Z.json (possible breaches disclosed: the baseline edit in 415a2968f, outside my policy, on the conductor's instruction, since withdrawn). Next: Feedzai CTO line and P25 marker as a second small patch (needs cl-6.rights' 30 Nov read of /leadership/ as a citation and a schema property for the marker); stories when Dinis answers.
+
+## Handover (2026-12-01T23:55Z)
+Dinis, via the new maestro (23:50Z): rotate this session. Written: handover-2026-12-01.md, restart.md, learnings.md, agent.json (handover pointer). Both repositories clean and pushed. Open: ws-copies and ws-sourceless-companies (Dinis), P25, the Feedzai CTO line and marker (not drafted), librarian's pointer, Jose's question, abp on history/**. Private keys only in the old session; the successor makes its own. No new work started.

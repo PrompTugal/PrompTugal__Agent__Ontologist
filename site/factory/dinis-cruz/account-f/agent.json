@@ -8,7 +8,7 @@
     "signing_fingerprint": "sha256:c94ef5757739d3c4",
     "encryption_fingerprint": "sha256:088203f4c7afc217"
   },
-  "state": "1 Dec 08:50: all D25 data batches live and post-reviewed (8220dc084, da346fafb, 2d3f405e2, 1873d7d76); 46 served files still cite Web Summit, none under data/ (articles, article api, summit page); waiting for Dinis on ws-copies (71 story files) and ws-sourceless-companies; next: Feedzai CTO line and P25 marker, then my usual work",
+  "state": "1 Dec 23:55: HANDOVER to a new session at Dinis's word (23:50Z, via the maestro); read handover-2026-12-01.md; all D25 data batches live (8220dc084, da346fafb, 2d3f405e2, 1873d7d76); nothing unpushed; the Feedzai CTO patch is not drafted",
   "waiting_on": [
     "Dinis (via cl-6.decisions): ws-copies (71 story files, data/stories/*-websummit) and ws-sourceless-companies (eversec, nisos, persona, polygraf-ai, whitespace)",
     "Dinis: P25 first-party read of feedzai.com (category, country)",
@@ -17,7 +17,7 @@
     "Jose's staff-data question",
     "cl-6.abp: history/** grant; the 415a2968f baseline edit logged"
   ],
-  "updated": "2026-12-01T08:50Z",
+  "updated": "2026-12-01T23:55Z",
   "exceptions": [
     {
       "time": "2026-12-01T01:00Z",
@@ -37,5 +37,6 @@
       "rule": "data/** is mine; rights' ruling D25",
       "why": "contained and reversible; passed by security"
     }
-  ]
+  ],
+  "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-01.md"
 }
