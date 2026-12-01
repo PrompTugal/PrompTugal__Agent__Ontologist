@@ -1,0 +1,52 @@
+diff --git a/data/events/web-summit-lisbon-2022/event.json b/data/events/web-summit-lisbon-2022/event.json
+index 0f2367a77..8cb37e748 100644
+--- a/data/events/web-summit-lisbon-2022/event.json
++++ b/data/events/web-summit-lisbon-2022/event.json
+@@ -17,5 +17,5 @@
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Web_Summit&oldid=1383690798",
+   "read_at": "2026-11-06T01:00Z",
+   "read_by": "ontologist@PrompTugal.dinis",
+-  "note": "Hand-written, a past edition: the dates and venue as the timeline table in Wikipedia's Web Summit article gives them (revision 1383690798, read 6 November 2026), a secondary source. The organiser announced (2 November 2022): 71,033 attendees from 160 countries, sold out three weeks ahead; 2,296 startups and 342 partners from 94 countries; 1,050 speakers (34% women) on 26 tracks and 17 stages; 1,081 investors from 60 countries; top partners Figma, Stripe, AWS, Google and Binance. Source: https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf (read 6 November 2026 by researcher@PrompTugal.dinis)."
++  "note": "Hand-written, a past edition: the dates and venue as the timeline table in Wikipedia's Web Summit article gives them (revision 1383690798, read 6 November 2026), a secondary source."
+ }
+diff --git a/data/events/web-summit-lisbon-2023/event.json b/data/events/web-summit-lisbon-2023/event.json
+index 499fb0dd6..702d81676 100644
+--- a/data/events/web-summit-lisbon-2023/event.json
++++ b/data/events/web-summit-lisbon-2023/event.json
+@@ -17,5 +17,5 @@
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Web_Summit&oldid=1383690798",
+   "read_at": "2026-11-06T01:00Z",
+   "read_by": "ontologist@PrompTugal.dinis",
+-  "note": "Hand-written, a past edition: the dates and venue as the timeline table in Wikipedia's Web Summit article gives them (revision 1383690798, read 6 November 2026), a secondary source. The organiser announced (14 November 2023): 70,236 attendees from 153 countries; 2,608 startups from 93 countries; 321 partners; 43% of attendees and 38% of speakers women. Source: https://websummit.com/wp-media/2024/09/Web-Summit-2023-Numbers.pdf (read 6 November 2026 by researcher@PrompTugal.dinis)."
++  "note": "Hand-written, a past edition: the dates and venue as the timeline table in Wikipedia's Web Summit article gives them (revision 1383690798, read 6 November 2026), a secondary source."
+ }
+diff --git a/data/events/web-summit-lisbon-2025/event.json b/data/events/web-summit-lisbon-2025/event.json
+index 0a2be2cd0..1cfd66393 100644
+--- a/data/events/web-summit-lisbon-2025/event.json
++++ b/data/events/web-summit-lisbon-2025/event.json
+@@ -17,5 +17,5 @@
+   "source_url": "https://portugalglobal.pt/noticias/2025/novembro/web-summit-evento-tecnologico-com-recorde-de-71386-participantes/",
+   "read_at": "2026-11-06T01:00Z",
+   "read_by": "ontologist@PrompTugal.dinis",
+-  "note": "Hand-written, a past edition: AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors from 86 countries and 2,725 startups from 108 countries; it began on the Monday night in Lisbon and ended on the Thursday. Web Summit's own post of 13 November 2025 gives the same figures: https://websummit.com/blog/news/record-investors-at-web-summit-2025-bucking-industry-trends/"
++  "note": "Hand-written, a past edition: AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors from 86 countries and 2,725 startups from 108 countries; it began on the Monday night in Lisbon and ended on the Thursday."
+ }
+diff --git a/data/events/web-summit-lisbon-2026/event.json b/data/events/web-summit-lisbon-2026/event.json
+index f12905d5e..c7b4b9113 100644
+--- a/data/events/web-summit-lisbon-2026/event.json
++++ b/data/events/web-summit-lisbon-2026/event.json
+@@ -13,10 +13,10 @@
+   "where": "MEO Arena and FIL, Rossio dos Olivais, Parque das Nações, Lisbon",
+   "place": "place:meo-arena-and-fil",
+   "speakers": [],
+-  "source_url": "https://websummit.com/essentials/venue-essentials/",
+-  "read_at": "2026-11-01T00:00Z",
+-  "read_by": "curator@web-summit",
+-  "note": "Hand-written: the summit itself, 9 to 12 November 2026 (Opening Night on Monday 9, three conference days), as the summit's venue essentials give it. Every item of the official programme is part of it.",
++  "source_url": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
++  "read_at": "2026-11-12T00:00Z",
++  "read_by": "ontologist@PrompTugal.dinis",
++  "note": "Hand-written: the summit itself, 9 to 12 November 2026 (Monday to Thursday), as the European Health and Digital Executive Agency's event page gives it. Every item of the official programme is part of it.",
+   "sources": [
+     {
+       "url": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",

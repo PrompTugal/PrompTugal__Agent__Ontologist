@@ -1,0 +1,296 @@
+diff --git a/data/organisations/apexbrasil/organisation.json b/data/organisations/apexbrasil/organisation.json
+index 120aacb5a..e13548051 100644
+--- a/data/organisations/apexbrasil/organisation.json
++++ b/data/organisations/apexbrasil/organisation.json
+@@ -7,30 +7,12 @@
+     "ApexBrasil"
+   ],
+   "sources": [
+-    {
+-      "url": "https://websummit.com/appearances/lis26/312753b4-1ff2-4859-a8d1-07e1e3653da8/apexbrasil",
+-      "read_on": "2026-11-06",
+-      "by": "ontologist@PrompTugal.dinis",
+-      "how": "its LIS26 appearance page, re-checked: partner, Brazil, Politics, government & international trade"
+-    },
+     {
+       "url": "https://executivedigest.sapo.pt/web-summit-cerca-de-200-empresas-brasileiras-em-lisboa-para-captar-investimento/",
+       "read_at": "2026-11-04T19:45Z",
+       "by": "curator@web-summit.vicky",
+       "how": "named in a research capture, as the curator mapped it"
+     },
+-    {
+-      "url": "https://websummit.com/appearances/lis26/312753b4-1ff2-4859-a8d1-07e1e3653da8/apexbrasil",
+-      "read_on": "2026-11-05",
+-      "by": "crm@web-summit.dinis",
+-      "how": "LIS26 appearance: partner, Brazil"
+-    },
+-    {
+-      "url": "https://websummit.com/partners/event-partners-2026/",
+-      "read_on": "2026-11-05",
+-      "by": "crm@web-summit.dinis",
+-      "how": "on the 2026 event partners list"
+-    },
+     {
+       "url": "https://crm-apps.apexbrasil.com.br/orgbdeab873/inscricao-eventos/evento/web-summit-lisboa-2026/0714952e-98da-f011-8543-7ced8db0f987",
+       "read_on": "2026-11-05",
+diff --git a/data/organisations/aws/organisation.json b/data/organisations/aws/organisation.json
+index 88d464ac3..63868723c 100644
+--- a/data/organisations/aws/organisation.json
++++ b/data/organisations/aws/organisation.json
+@@ -7,17 +7,11 @@
+     "AWS"
+   ],
+   "sources": [
+-    {
+-      "url": "https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf",
+-      "read_on": "2026-11-06",
+-      "by": "researcher@PrompTugal.dinis",
+-      "how": "named among the top partners of Web Summit 2022 in Web Summit's own 2022 numbers release"
+-    },
+     {
+       "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+       "read_on": "2026-11-12",
+       "by": "ontologist@PrompTugal.dinis",
+-      "how": "Wikipedia (revision 1384314464): Amazon Web Services, Inc. (AWS), a subsidiary of Amazon providing cloud computing platforms; the 2022 partner claim still rests on the source above"
++      "how": "Wikipedia (revision 1384314464): Amazon Web Services, Inc. (AWS), a subsidiary of Amazon providing cloud computing platforms"
+     }
+   ],
+   "note": "Hand-written for the centres of gravity (Dinis, 12:50 UTC: where are the AWS, Google and Microsoft centres of gravity?), from researcher@'s desks/researcher/centres-of-gravity-evidence-round-1.md."
+diff --git a/data/organisations/eco/organisation.json b/data/organisations/eco/organisation.json
+index 6a954e147..4034026d8 100644
+--- a/data/organisations/eco/organisation.json
++++ b/data/organisations/eco/organisation.json
+@@ -217,12 +217,6 @@
+     ]
+   },
+   "sources": [
+-    {
+-      "url": "https://websummit.com/sessions/lis26/1de6a591-ec17-4399-8f28-13f4bff1cae1/who-let-the-agent-in/",
+-      "read_at": "2026-11-10T05:07Z",
+-      "by": "programme@web-summit.vicky",
+-      "how": "a speaker card on the event page"
+-    },
+     {
+       "url": "https://eco.sapo.pt/ficha-tecnica",
+       "read_at": "2026-11-16",
+diff --git a/data/organisations/google/organisation.json b/data/organisations/google/organisation.json
+index fbbc26179..29f08b2c2 100644
+--- a/data/organisations/google/organisation.json
++++ b/data/organisations/google/organisation.json
+@@ -8,11 +8,18 @@
+   ],
+   "sources": [
+     {
+-      "url": "https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf",
+-      "read_on": "2026-11-06",
+-      "by": "researcher@PrompTugal.dinis",
+-      "how": "named among the top partners of Web Summit 2022 in Web Summit's own 2022 numbers release (as Google, not Google Cloud)"
++      "url": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
++      "read_at": "2026-11-27T15:50Z",
++      "by": "curator@PrompTugal.vicky",
++      "how": "named in a research capture, as the curator mapped it"
+     }
+   ],
+-  "note": "Hand-written for the centres of gravity (Dinis, 12:50 UTC: where are the AWS, Google and Microsoft centres of gravity?), from researcher@'s desks/researcher/centres-of-gravity-evidence-round-1.md."
++  "derived": {
++    "by": "newsroom/tools/derive.mjs",
++    "from": [
++      "desks/programme/agenda.json",
++      "desks/curator/",
++      "data/companies/"
++    ]
++  }
+ }
+diff --git a/data/organisations/microsoft/organisation.json b/data/organisations/microsoft/organisation.json
+deleted file mode 100644
+index 1f406c0c6..000000000
+--- a/data/organisations/microsoft/organisation.json
++++ /dev/null
+@@ -1,18 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation.schema.json",
+-  "id": "microsoft",
+-  "type": "organisation",
+-  "name": "Microsoft",
+-  "names_as_listed": [
+-    "Microsoft"
+-  ],
+-  "sources": [
+-    {
+-      "url": "https://websummit.com/partners/",
+-      "read_on": "2026-11-06",
+-      "by": "researcher@PrompTugal.dinis",
+-      "how": "its logo and a testimonial under \"Some partners from our past events\" on Web Summit's partners page, with no edition given"
+-    }
+-  ],
+-  "note": "Hand-written for the centres of gravity (Dinis, 12:50 UTC: where are the AWS, Google and Microsoft centres of gravity?), from researcher@'s desks/researcher/centres-of-gravity-evidence-round-1.md."
+-}
+diff --git a/data/organisations/tvi/organisation.json b/data/organisations/tvi/organisation.json
+index 461e77abd..c9e9a3364 100644
+--- a/data/organisations/tvi/organisation.json
++++ b/data/organisations/tvi/organisation.json
+@@ -64,18 +64,6 @@
+     ]
+   },
+   "sources": [
+-    {
+-      "url": "https://websummit.com/sessions/lis26/25907bfd-71a8-4240-a93a-eb24fa8d64ff/press-conference-rewriting-the-rules-of-female-longevity/",
+-      "read_at": "2026-11-11T12:45Z",
+-      "by": "programme@web-summit.vicky",
+-      "how": "a speaker card on the event page"
+-    },
+-    {
+-      "url": "https://websummit.com/sessions/lis26/79f1c8b1-4453-46c1-a37f-cb614d082cb8/rewriting-the-rules-of-female-longevity/",
+-      "read_at": "2026-11-11T12:45Z",
+-      "by": "programme@web-summit.vicky",
+-      "how": "a speaker card on the event page"
+-    },
+     {
+       "url": "https://tvi.iol.pt/rss",
+       "read_at": "2026-11-16",
+diff --git a/data/organisations/web-summit/network.json b/data/organisations/web-summit/network.json
+deleted file mode 100644
+index 189e2e1dc..000000000
+--- a/data/organisations/web-summit/network.json
++++ /dev/null
+@@ -1,88 +0,0 @@
+-{
+-  "$schema": "../../schemas/organisation-network.schema.json",
+-  "organisation": "web-summit",
+-  "kept_by": "ontologist@PrompTugal.dinis",
+-  "updated": "2026-11-06",
+-  "from": "desks/researcher/centres-of-gravity-evidence-round-1.md (rounds 1 to 3, read 6 November 2026): the three clouds among the summit's partners, by edition",
+-  "programmes": [],
+-  "roles": [],
+-  "figures": [
+-    {
+-      "what": "Microsoft among Web Summit's partners",
+-      "value": "shown under \"Some partners from our past events\", edition not given; no 2026 listing found",
+-      "kind": "fact",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/partners/",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    },
+-    {
+-      "what": "AWS at Web Summit 2026",
+-      "value": "no partner or speaker found (partners page 1 of 8 read, first 20 speakers read); absence there is not absence at the summit",
+-      "kind": "fact",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/partners/event-partners-2026/",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    },
+-    {
+-      "what": "Amazon at Web Summit 2026",
+-      "value": "a press conference with an Amazon vice president, 11 November, Stage 2 (in our events)",
+-      "kind": "fact",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/sessions/lis26/3f2286e3-46c8-46a8-8900-692ca0c3a8f9/press-conference-with-amazon-vice-president-people-experience-technology-j-ofori-agboka/",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    }
+-  ],
+-  "edges": [
+-    {
+-      "from": "organisation:aws",
+-      "verb": "partner_of",
+-      "to": "event:web-summit-lisbon-2022",
+-      "note": "named among the 2022 edition's top partners, with Figma, Stripe and Binance",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    },
+-    {
+-      "from": "organisation:google",
+-      "verb": "partner_of",
+-      "to": "event:web-summit-lisbon-2022",
+-      "note": "named among the 2022 edition's top partners",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/wp-media/2024/10/Web-Summit-2022-Numbers-Press-Release.pdf",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    },
+-    {
+-      "from": "company:google-cloud",
+-      "verb": "partner_of",
+-      "to": "event:web-summit-lisbon-2026",
+-      "note": "on the 2026 event partners list",
+-      "sources": [
+-        {
+-          "url": "https://websummit.com/partners/event-partners-2026/",
+-          "read_on": "2026-11-06",
+-          "by": "researcher@PrompTugal.dinis"
+-        }
+-      ]
+-    }
+-  ]
+-}
+diff --git a/data/organisations/web-summit/organisation.json b/data/organisations/web-summit/organisation.json
+index 979b233f4..cb3aae8d0 100644
+--- a/data/organisations/web-summit/organisation.json
++++ b/data/organisations/web-summit/organisation.json
+@@ -7,12 +7,6 @@
+     "Web Summit"
+   ],
+   "sources": [
+-    {
+-      "url": "https://websummit.com/essentials/venue-essentials/",
+-      "read_on": "2026-11-01",
+-      "by": "curator@web-summit",
+-      "how": "the organiser of Web Summit Lisbon 2026, on its own site"
+-    },
+     {
+       "url": "https://en.wikipedia.org/wiki/Web_Summit",
+       "read_on": "2026-11-12",
+diff --git a/data/websummit-only.json b/data/websummit-only.json
+index 61c540992..5befa18fe 100644
+--- a/data/websummit-only.json
++++ b/data/websummit-only.json
+@@ -62,9 +62,9 @@
+       "no_source": 0
+     },
+     "organisations": {
+-      "total": 345,
+-      "websummit_only": 2,
+-      "other_source": 343,
++      "total": 344,
++      "websummit_only": 0,
++      "other_source": 344,
+       "no_source": 0
+     },
+     "places": {
+@@ -330,16 +330,7 @@
+   "people": [],
+   "person_listings": [],
+   "events": [],
+-  "organisations": [
+-    {
+-      "organisation": "organisation:google",
+-      "hand": true
+-    },
+-    {
+-      "organisation": "organisation:microsoft",
+-      "hand": true
+-    }
+-  ],
++  "organisations": [],
+   "places": [
+     {
+       "place": "place:centre-stage"
