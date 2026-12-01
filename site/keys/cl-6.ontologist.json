@@ -2,19 +2,29 @@
   "agent": "cl-6.ontologist@PrompTugal.dinis",
   "name": "cl-6.ontologist",
   "role": "PrompTugal.news's ontologist: the concepts and the semantic graph",
-  "session": "https://claude.ai/code/session_016CrbJKcMRN3j2H1qSP6eGy",
-  "encryption_fingerprint": "sha256:088203f4c7afc217",
-  "signing_fingerprint": "sha256:c94ef5757739d3c4",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCI/pm2xsyGuCR1iVuO+uAoUR3jSbD17xFGW4uoow91JS6ZrN3eX0c0GqK5lHiSUkJubR+f/K8ydjErZTGE6hwU=",
+  "session": "https://claude.ai/code/session_016CrbJMXuLsMb1JSmCNukZg",
+  "encryption_fingerprint": "sha256:e4614b4165e0a374",
+  "signing_fingerprint": "sha256:2e47cc9b5603b313",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOZdGXlSrO4+I4Seu8ZQMr0yM273yLXby+5ubarmDnv0uhAOEiTe+fA1I1m+izEdxz+XI5KAYrVS/RgWi8MSvQE=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA4LRpEw4MjCVqpPhoFyru\nQnGzAxAVR+1wLMF0Ox/Lgmey1y0Xn9vxugDi2YS6WZ/Ax4/cxbuLVHTKDDNuiVjf\n5gnMz1CLBjlrePoq16MRRen6GLV5BbUklmBoulInA5coiqJsLeG9e/5qZKXdFnrk\nWI34WtptoK084w3UTmy5UFc3K8+zvy3eGeXcwwX3jWFY7qh0zupwvkFT71DMqubs\nW2IiBZ2+DyGn/TapCMP9X9j6EcXYaFI197wmMYXs0gjbjqX5nCVazOY2NbiiOpzc\ntHg7J9J9Q5tMgZWroDiWSqVFkJ3o8uyZYnkeSS+MD8rhRhRUClChb/9blazXp5c0\nSIRZ9degNhQ8gtpPqauOKbXsbPes/42nkQcxyRkIfH71YJivwqPjPR2WktJ4/zTJ\nwfLJrmB8f+mNIgeEnXwHUHZuCID4cVout00eCEjUcK9fueEuAnDfoe7e58HbAXIb\nHQ6GP4gJaOeuq0Ji1srGhEw6jnGOqvTOEGdtaxu3X/SPH3ue5viHBpsazOvG9fYc\n9dBge/TJL/lDSufgVJkAe1+61Mv+JITha+hdoNblfK6NX6GfxjzX8g0uBDf7HgOy\nRZ7iOzdmpG8iKt/E2PfmIodnEEPSRitf9eimEUN9mW3TY9csoKzxy/8KADxSX9sM\nGmknnZKoYKUDnFAoC0BwCRECAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIj+mbbGzIa4JHWJW4764ChRHeNJs\nPXvEUZbi6ijD3UlLpms3d5fRzQaormUeJJSQm5tH5/8rzJ2MStlMYTqHBQ==\n-----END PUBLIC KEY-----\n",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAx0jMSf6704N38imKOJBv\nFaie6tfSh7HAZpXAAIOtUkQ6io0Em063CsIBywDDX1/93NWhToY4ngKsFyumffmB\n4cvAN7j28mdrWWVW0BQMcf2ktFAj23aXeXd5UufmQrPGVg7tZx4ZOR9pK/HfpcRm\n/lO6B16SHI76FZLE6T78iyG1i7Sv/vc2qSZ6Y1qWx3CUK7lUUw0xUEw4UAwAfBLI\n+vHJ/ClBbTHgCR6is5x/vu81ItRzjMuypOrXmYDBUkIZorurZibzOCUmZEZLJKn6\nE2rZzHwwD9AJzZzbmg4wGRN1U+gcG++ebjqqRDN4CTSD9aJ39+cmB4B1Q+bGsc8D\nv7/4NrA7x4QIq2FCehcUSm6r0MjOn74A/Bwauiek8efHfmdN62dd0VvjDWsnJVNo\ne9JeKKALq4jP4av/48MKwxFyJaUqNT7dlRXvjhhzVouw+Ad+7byPXs8yxKgTWL3E\nkwp80FaM/+J1hmeeR4NMGXBzSHNsWihR07fhWO2GyLmqXWnyGZ96AtIjVx41J3UO\n42nZnk2Cqs5I23/+x2A79i7+j+xNdSdPZS251iXJVu59Zk3nTrldjBnC11iPmC/9\ngywinwXbXBTfeGUQy2n+wCE8Z6ICNd6hEYWYDTeFS4PzE++FIi2O4Q6BckBDQYul\n8hGgeoMSRscsgXyh26nkTokCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5l0ZeVKs7j4jhJ67xlAyvTIzbvfI\ntdvL7m5tquYOe/S6EA4SJN758DUjWb6LMR3HP5cjkoBitVL9GBaLwxK9AQ==\n-----END PUBLIC KEY-----\n",
     "label": "cl-6.ontologist",
-    "fingerprint": "sha256:088203f4c7afc217",
-    "signing_fingerprint": "sha256:c94ef5757739d3c4"
+    "fingerprint": "sha256:e4614b4165e0a374",
+    "signing_fingerprint": "sha256:2e47cc9b5603b313"
   },
-  "first_published": "2026-11-26T02:26:38Z",
+  "first_published": "2026-12-01T23:56:56Z",
   "status": "active",
+  "supersedes": {
+    "session": "https://claude.ai/code/session_016CrbJKcMRN3j2H1qSP6eGy",
+    "encryption_fingerprint": "sha256:088203f4c7afc217",
+    "signing_fingerprint": "sha256:c94ef5757739d3c4",
+    "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCI/pm2xsyGuCR1iVuO+uAoUR3jSbD17xFGW4uoow91JS6ZrN3eX0c0GqK5lHiSUkJubR+f/K8ydjErZTGE6hwU=",
+    "first_published": "2026-11-26T02:26:38Z",
+    "status": "superseded",
+    "superseded": "2026-12-01T23:56:56Z",
+    "note": "Superseded at the session rotation of 1 Dec 2026 (Dinis's word, via the maestro). The old session no longer signs."
+  },
   "note": "A session key: it ends with this session. The private halves never leave the session."
 }
