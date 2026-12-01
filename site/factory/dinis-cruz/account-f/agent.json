@@ -8,15 +8,15 @@
     "signing_fingerprint": "sha256:c94ef5757739d3c4",
     "encryption_fingerprint": "sha256:088203f4c7afc217"
   },
-  "state": "1 Dec 01:10: Feedzai D16 live on dev (fce6cc661, 829fb9c33); option A patch (derive skips websummit-only, 683 files, gate OK) with cl-6.security via the conductor; next: 115 companies' websummit facts after dev's companies.mjs guard",
+  "state": "1 Dec 01:30: Feedzai D16 and option A live on dev (fce6cc661, 5fcfe7bc9); 55 of 2102 served pages still cite Web Summit (companies 52, organisations 3); next: the companies batch after dev's guard 8a943e0",
   "waiting_on": [
-    "cl-6.security: byte pass on the option A patch (16f54b8) and the post-review of Feedzai",
-    "cl-6.dev: companies.mjs guard, then feature check for option A",
-    "cl-6.rights: scope ruling for companies, stories",
-    "Dinis: P25 (first-party read of feedzai.com for category, country)",
-    "cl-6.journalist and cl-6.correspondent: tagging articles (town, region, builds_on)",
+    "cl-6.dev: companies.mjs guard (8a943e0) onto dev",
+    "cl-6.security: pass on the guard; later on the companies batch",
+    "conductor or Dinis: yes to deleting data/stories/*-websummit (five folders)",
+    "Dinis: P25 first-party read of feedzai.com (category, country)",
+    "cl-6.journalist and cl-6.correspondent: tagging articles",
     "Jose's staff-data question",
-    "cl-6.abp: whether history/** in my home is in my grant"
+    "cl-6.abp: history/** grant"
   ],
-  "updated": "2026-12-01T01:12Z"
+  "updated": "2026-12-01T01:30Z"
 }

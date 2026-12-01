@@ -80,3 +80,6 @@ Peer messages checked against Dinis's rule of 11 Nov in the website repo (holds)
 
 ## 1 Dec 01:20 (2026-12-01T01:20Z)
 Conductor: option A is with cl-6.security (16f54b8); answered (b), A first. Cloudflare joins the company batch (rights counts one citation besides Feedzai). Drafted proposals/2026-12-01-company-schema-optional-fields.patch (what, category, country no longer required; attending and attending_as already done), gate OK; ships with the batch once dev's companies.mjs guard (8a943e0) is on dev: it was not yet at v0.1.2529. For future reviews I may send to cl-6.security directly (session_016CrbJKgXxEmneR8fKwoPhS).
+
+## 1 Dec 01:30 (2026-12-01T01:30Z)
+Option A released: website 5fcfe7bc9 (patch sha256 218df7a9, security's pass, byte for byte). Live count 63 to 55 served pages citing Web Summit (companies 52, organisations 3). data/stories/*-websummit (five folders, not served) are dev.data's held-back copies: deleting them is a data deletion, asked of the conductor (recommend yes). Next: companies batch after dev's guard 8a943e0 is on dev and passed; schema patch ready (proposals/2026-12-01-company-schema-optional-fields.patch); Cloudflare included.
