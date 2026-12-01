@@ -8,15 +8,14 @@
     "signing_fingerprint": "sha256:c94ef5757739d3c4",
     "encryption_fingerprint": "sha256:088203f4c7afc217"
   },
-  "state": "1 Dec 01:30: Feedzai D16 and option A live on dev (fce6cc661, 5fcfe7bc9); 55 of 2102 served pages still cite Web Summit (companies 52, organisations 3); next: the companies batch after dev's guard 8a943e0",
+  "state": "1 Dec 02:50: Feedzai D16, option A and the companies batch live on dev (fce6cc661, 5fcfe7bc9, 415a2968f); 2 of 2106 served pages still cite Web Summit (eco, tvi); next: stories (41 files), eco, tvi, network.json, then places and events, each to security first",
   "waiting_on": [
-    "cl-6.dev: companies.mjs guard (8a943e0) onto dev",
-    "cl-6.security: pass on the guard; later on the companies batch",
-    "conductor or Dinis: yes to deleting data/stories/*-websummit (five folders)",
+    "cl-6.security: post-review of 415a2968f",
+    "Dinis (via cl-6.decisions): ws-sourceless-companies and ws-copies (data/stories/*-websummit)",
     "Dinis: P25 first-party read of feedzai.com (category, country)",
     "cl-6.journalist and cl-6.correspondent: tagging articles",
     "Jose's staff-data question",
     "cl-6.abp: history/** grant"
   ],
-  "updated": "2026-12-01T01:30Z"
+  "updated": "2026-12-01T02:50Z"
 }
