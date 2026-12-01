@@ -1,0 +1,272 @@
+diff --git a/data/events/web-summit-lisbon-2026/event.json b/data/events/web-summit-lisbon-2026/event.json
+index c7b4b9113..1dac0cf1b 100644
+--- a/data/events/web-summit-lisbon-2026/event.json
++++ b/data/events/web-summit-lisbon-2026/event.json
+@@ -10,7 +10,7 @@
+   "end_date": "2026-11-12",
+   "time": null,
+   "shows_as": "free",
+-  "where": "MEO Arena and FIL, Rossio dos Olivais, Parque das Nações, Lisbon",
++  "where": "MEO Arena and FIL, Rossio dos Olivais, Lisbon",
+   "place": "place:meo-arena-and-fil",
+   "speakers": [],
+   "source_url": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
+diff --git a/data/places/disco-bar/place.json b/data/places/disco-bar/place.json
+deleted file mode 100644
+index cb5d40bfc..000000000
+--- a/data/places/disco-bar/place.json
++++ /dev/null
+@@ -1,13 +0,0 @@
+-{
+-  "$schema": "../../schemas/place.schema.json",
+-  "id": "disco-bar",
+-  "type": "place",
+-  "name": "Disco Bar",
+-  "kind": "room",
+-  "located_in": "place:meo-arena-and-fil",
+-  "matches": [
+-    "Disco Bar"
+-  ],
+-  "source": "https://websummit.com/schedule/date/2026-11-09/page/1/",
+-  "note": "A Night Summit venue as the summit's schedule names it (\"Disco Bar (Night Summit), MEO Arena and FIL\", read by the programme desk); the schedule does not say which of the two buildings it is in."
+-}
+diff --git a/data/places/fil/place.json b/data/places/fil/place.json
+index 41125f186..a37d942dc 100644
+--- a/data/places/fil/place.json
++++ b/data/places/fil/place.json
+@@ -6,6 +6,6 @@
+   "kind": "building",
+   "located_in": "place:meo-arena-and-fil",
+   "matches": [],
+-  "source": "https://websummit.com/essentials/venue-essentials/",
+-  "note": "Feira Internacional de Lisboa, one of the summit's two buildings."
++  "source": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
++  "note": "FIL, named with the MEO Arena as the summit's venue by the European Health and Digital Executive Agency's event page."
+ }
+diff --git a/data/places/humberto-delgado-airport-terminal-1/place.json b/data/places/humberto-delgado-airport-terminal-1/place.json
+deleted file mode 100644
+index 2e239a268..000000000
+--- a/data/places/humberto-delgado-airport-terminal-1/place.json
++++ /dev/null
+@@ -1,13 +0,0 @@
+-{
+-  "$schema": "../../schemas/place.schema.json",
+-  "id": "humberto-delgado-airport-terminal-1",
+-  "type": "place",
+-  "name": "Humberto Delgado Airport, Terminal 1",
+-  "kind": "venue",
+-  "located_in": "place:lisbon",
+-  "matches": [
+-    "Humberto Delgado Airport, Terminal 1, Lisbon"
+-  ],
+-  "source": "https://websummit.com/essentials/registration-essentials/",
+-  "note": "A registration point (lanyards and wristbands), as the summit lists it."
+-}
+diff --git a/data/places/lisbon/place.json b/data/places/lisbon/place.json
+index 16955b185..d8a0dac19 100644
+--- a/data/places/lisbon/place.json
++++ b/data/places/lisbon/place.json
+@@ -9,7 +9,7 @@
+     "Lisbon (venue not given on the page)",
+     "Centre of Lisbon"
+   ],
+-  "source": "https://websummit.com/essentials/venue-essentials/",
++  "source": "https://en.wikipedia.org/wiki/Lisbon",
+   "sources": [
+     {
+       "url": "https://en.wikipedia.org/wiki/Lisbon",
+diff --git a/data/places/meo-arena-and-fil/place.json b/data/places/meo-arena-and-fil/place.json
+index 27952424f..71f5f5da8 100644
+--- a/data/places/meo-arena-and-fil/place.json
++++ b/data/places/meo-arena-and-fil/place.json
+@@ -4,9 +4,9 @@
+   "type": "place",
+   "name": "MEO Arena and FIL",
+   "kind": "venue",
+-  "located_in": "place:parque-das-nacoes",
++  "located_in": "place:lisbon",
+   "matches": [],
+-  "source": "https://websummit.com/essentials/venue-essentials/",
++  "source": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
+   "note": "The summit's venue, as the summit names it: the MEO Arena (once called Altice Arena) and FIL, Rossio dos Olivais, Parque das Nações.",
+   "sources": [
+     {
+diff --git a/data/places/parque-das-nacoes/place.json b/data/places/parque-das-nacoes/place.json
+deleted file mode 100644
+index 90002d826..000000000
+--- a/data/places/parque-das-nacoes/place.json
++++ /dev/null
+@@ -1,26 +0,0 @@
+-{
+-  "$schema": "../../schemas/place.schema.json",
+-  "id": "parque-das-nacoes",
+-  "type": "place",
+-  "name": "Parque das Nações",
+-  "kind": "district",
+-  "located_in": "place:lisbon",
+-  "matches": [
+-    "Parque das Nações"
+-  ],
+-  "source": "https://websummit.com/essentials/venue-essentials/",
+-  "at": [
+-    -9.0953,
+-    38.7689
+-  ],
+-  "at_source": {
+-    "url": "https://www.wikidata.org/wiki/Q1428475",
+-    "read_at": "2026-11-20T10:00Z",
+-    "how": "Wikidata coordinate location (P625), read on that item"
+-  },
+-  "wikidata": {
+-    "id": "Q1428475",
+-    "read_at": "2026-11-20T10:00Z",
+-    "how": "read: the item is the Parque das Nações of this record (label and description checked)"
+-  }
+-}
+diff --git a/data/places/pavilhao-de-portugal/place.json b/data/places/pavilhao-de-portugal/place.json
+deleted file mode 100644
+index 1e05ec46b..000000000
+--- a/data/places/pavilhao-de-portugal/place.json
++++ /dev/null
+@@ -1,13 +0,0 @@
+-{
+-  "$schema": "../../schemas/place.schema.json",
+-  "id": "pavilhao-de-portugal",
+-  "type": "place",
+-  "name": "Pavilhão de Portugal",
+-  "kind": "venue",
+-  "located_in": "place:parque-das-nacoes",
+-  "matches": [
+-    "Pavilhão de Portugal, Alameda dos Oceanos, Parque das Nações, Lisbon"
+-  ],
+-  "source": "https://websummit.com/essentials/registration-essentials/",
+-  "note": "A registration point, Alameda dos Oceanos, as the summit lists it."
+-}
+diff --git a/data/places/social-club/place.json b/data/places/social-club/place.json
+deleted file mode 100644
+index 8446ef3ae..000000000
+--- a/data/places/social-club/place.json
++++ /dev/null
+@@ -1,13 +0,0 @@
+-{
+-  "$schema": "../../schemas/place.schema.json",
+-  "id": "social-club",
+-  "type": "place",
+-  "name": "Social Club",
+-  "kind": "room",
+-  "located_in": "place:meo-arena-and-fil",
+-  "matches": [
+-    "Social Club"
+-  ],
+-  "source": "https://websummit.com/schedule/date/2026-11-09/page/1/",
+-  "note": "A Night Summit venue as the summit's schedule names it (\"Social Club (Night Summit), MEO Arena and FIL\", read by the programme desk); the schedule does not say which of the two buildings it is in."
+-}
+diff --git a/data/site/places-registry.json b/data/site/places-registry.json
+index 58c76c318..d4a7bc7f1 100644
+--- a/data/site/places-registry.json
++++ b/data/site/places-registry.json
+@@ -75,7 +75,6 @@
+     "new-zealand": "new-zealand",
+     "newham": "newham",
+     "olhao": "olhao",
+-    "parque-das-nacoes": "parque-das-nacoes",
+     "portalegre": "portalegre",
+     "portimao": "portimao",
+     "porto": "porto",
+@@ -1141,21 +1140,6 @@
+       ],
+       "wikidata": null
+     },
+-    {
+-      "id": "parque-das-nacoes",
+-      "name": "Parque das Nações",
+-      "kind": "district",
+-      "parent": "place:lisbon",
+-      "country": "PT",
+-      "timezone": null,
+-      "aliases": [],
+-      "seat": null,
+-      "at": [
+-        -9.0953,
+-        38.7689
+-      ],
+-      "wikidata": "Q1428475"
+-    },
+     {
+       "id": "portalegre",
+       "name": "Portalegre",
+diff --git a/data/websummit-only.json b/data/websummit-only.json
+index 5befa18fe..2012081cd 100644
+--- a/data/websummit-only.json
++++ b/data/websummit-only.json
+@@ -68,9 +68,9 @@
+       "no_source": 0
+     },
+     "places": {
+-      "total": 150,
+-      "websummit_only": 43,
+-      "other_source": 107,
++      "total": 145,
++      "websummit_only": 37,
++      "other_source": 108,
+       "no_source": 0
+     }
+   },
+@@ -344,18 +344,9 @@
+     {
+       "place": "place:developer-lounge"
+     },
+-    {
+-      "place": "place:disco-bar"
+-    },
+-    {
+-      "place": "place:fil"
+-    },
+     {
+       "place": "place:gale-patio"
+     },
+-    {
+-      "place": "place:humberto-delgado-airport-terminal-1"
+-    },
+     {
+       "place": "place:ibm-portugal"
+     },
+@@ -398,12 +389,6 @@
+     {
+       "place": "place:palacete-dos-condes-de-monte-real"
+     },
+-    {
+-      "place": "place:parque-das-nacoes"
+-    },
+-    {
+-      "place": "place:pavilhao-de-portugal"
+-    },
+     {
+       "place": "place:pavilion-5"
+     },
+@@ -416,9 +401,6 @@
+     {
+       "place": "place:rua-das-portas-de-santo-antao"
+     },
+-    {
+-      "place": "place:social-club"
+-    },
+     {
+       "place": "place:soul-kitchen-and-bar"
+     },
+diff --git a/data/wikipedia/web-summit/meets.json b/data/wikipedia/web-summit/meets.json
+index 970737102..e1b93c35f 100644
+--- a/data/wikipedia/web-summit/meets.json
++++ b/data/wikipedia/web-summit/meets.json
+@@ -31,11 +31,6 @@
+       "how": "by hand",
+       "why": "the arena is half of the summit's venue as the summit names it, MEO Arena and FIL"
+     },
+-    {
+-      "wikipedia": "Parque das Nações",
+-      "ref": "place:parque-das-nacoes",
+-      "how": "exact name"
+-    },
+     {
+       "wikipedia": "Portugal",
+       "ref": "place:portugal",
