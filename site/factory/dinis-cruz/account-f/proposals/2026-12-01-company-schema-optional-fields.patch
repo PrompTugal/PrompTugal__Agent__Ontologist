@@ -1,0 +1,14 @@
+diff --git a/data/schemas/company.schema.json b/data/schemas/company.schema.json
+index 0a8261452..631adf9b9 100644
+--- a/data/schemas/company.schema.json
++++ b/data/schemas/company.schema.json
+@@ -9,9 +9,6 @@
+     "type",
+     "name",
+     "website",
+-    "what",
+-    "category",
+-    "country",
+     "field_sources",
+     "aliases",
+     "from"
