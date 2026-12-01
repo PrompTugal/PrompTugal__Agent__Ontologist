@@ -31,37 +31,53 @@ index cb5d40bfc..000000000
 -  "note": "A Night Summit venue as the summit's schedule names it (\"Disco Bar (Night Summit), MEO Arena and FIL\", read by the programme desk); the schedule does not say which of the two buildings it is in."
 -}
 diff --git a/data/places/fil/place.json b/data/places/fil/place.json
-index 41125f186..a37d942dc 100644
+index 41125f186..298127a7f 100644
 --- a/data/places/fil/place.json
 +++ b/data/places/fil/place.json
-@@ -6,6 +6,6 @@
+@@ -6,6 +6,14 @@
    "kind": "building",
    "located_in": "place:meo-arena-and-fil",
    "matches": [],
 -  "source": "https://websummit.com/essentials/venue-essentials/",
 -  "note": "Feira Internacional de Lisboa, one of the summit's two buildings."
-+  "source": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
-+  "note": "FIL, named with the MEO Arena as the summit's venue by the European Health and Digital Executive Agency's event page."
++  "source": "https://www.fil.pt/sobre-a-fil/",
++  "note": "Feira Internacional de Lisboa: an events space with four large pavilions, run by an organisation of the Fundação AIP, as its own page says.",
++  "sources": [
++    {
++      "url": "https://www.fil.pt/sobre-a-fil/",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "the operator's own page (Portuguese): Feira Internacional de Lisboa, a space in Parque das Nações designed for events, with four large pavilions; an organisation of the Fundação AIP"
++    }
++  ]
  }
 diff --git a/data/places/humberto-delgado-airport-terminal-1/place.json b/data/places/humberto-delgado-airport-terminal-1/place.json
-deleted file mode 100644
-index 2e239a268..000000000
+index 2e239a268..d91da6603 100644
 --- a/data/places/humberto-delgado-airport-terminal-1/place.json
-+++ /dev/null
-@@ -1,13 +0,0 @@
--{
--  "$schema": "../../schemas/place.schema.json",
--  "id": "humberto-delgado-airport-terminal-1",
--  "type": "place",
--  "name": "Humberto Delgado Airport, Terminal 1",
--  "kind": "venue",
--  "located_in": "place:lisbon",
--  "matches": [
--    "Humberto Delgado Airport, Terminal 1, Lisbon"
--  ],
++++ b/data/places/humberto-delgado-airport-terminal-1/place.json
+@@ -8,6 +8,20 @@
+   "matches": [
+     "Humberto Delgado Airport, Terminal 1, Lisbon"
+   ],
 -  "source": "https://websummit.com/essentials/registration-essentials/",
 -  "note": "A registration point (lanyards and wristbands), as the summit lists it."
--}
++  "source": "https://en.wikipedia.org/wiki/Lisbon_Humberto_Delgado_Airport",
++  "note": "Terminal 1 of Lisbon's international airport, run by ANA (a VINCI Airports company); a new South Pier is being added, as VINCI Airports says. Airport-level facts: no page describes the terminal as a separate place.",
++  "sources": [
++    {
++      "url": "https://en.wikipedia.org/wiki/Lisbon_Humberto_Delgado_Airport",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "Wikipedia (revision 1387581796, 24 November 2026): Lisbon's international airport, in Olivais, opened 1942, run by ANA Aeroportos de Portugal under a concession for 2012 to 2062; Wikidata Q403671"
++    },
++    {
++      "url": "https://en.newsroom.vinci-airports.com/news/ana-vinci-airports-signs-the-main-contract-to-launch-modernisation-works-at-lisbon-humberto-delgado-airport-7ddb4-46ae7.html",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "VINCI Airports release: Terminal 1 is being expanded with a new South Pier of 33,000 square metres, a EUR 233 million contract, works expected to complete by 2027"
++    }
++  ]
+ }
 diff --git a/data/places/lisbon/place.json b/data/places/lisbon/place.json
 index 16955b185..d8a0dac19 100644
 --- a/data/places/lisbon/place.json
@@ -76,72 +92,75 @@ index 16955b185..d8a0dac19 100644
      {
        "url": "https://en.wikipedia.org/wiki/Lisbon",
 diff --git a/data/places/meo-arena-and-fil/place.json b/data/places/meo-arena-and-fil/place.json
-index 27952424f..71f5f5da8 100644
+index 27952424f..34a075ab4 100644
 --- a/data/places/meo-arena-and-fil/place.json
 +++ b/data/places/meo-arena-and-fil/place.json
-@@ -4,9 +4,9 @@
-   "type": "place",
-   "name": "MEO Arena and FIL",
+@@ -6,8 +6,8 @@
    "kind": "venue",
--  "located_in": "place:parque-das-nacoes",
-+  "located_in": "place:lisbon",
+   "located_in": "place:parque-das-nacoes",
    "matches": [],
 -  "source": "https://websummit.com/essentials/venue-essentials/",
+-  "note": "The summit's venue, as the summit names it: the MEO Arena (once called Altice Arena) and FIL, Rossio dos Olivais, Parque das Nações.",
 +  "source": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
-   "note": "The summit's venue, as the summit names it: the MEO Arena (once called Altice Arena) and FIL, Rossio dos Olivais, Parque das Nações.",
++  "note": "The venue the European Health and Digital Executive Agency gives for the summit: MEO Arena and FIL, Rossio dos Olivais, Lisbon. The arena was the Altice Arena until it was renamed, as Wikipedia's Web Summit article says.",
    "sources": [
      {
+       "url": "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en",
 diff --git a/data/places/parque-das-nacoes/place.json b/data/places/parque-das-nacoes/place.json
-deleted file mode 100644
-index 90002d826..000000000
+index 90002d826..c46c6bec7 100644
 --- a/data/places/parque-das-nacoes/place.json
-+++ /dev/null
-@@ -1,26 +0,0 @@
--{
--  "$schema": "../../schemas/place.schema.json",
--  "id": "parque-das-nacoes",
--  "type": "place",
--  "name": "Parque das Nações",
--  "kind": "district",
--  "located_in": "place:lisbon",
--  "matches": [
--    "Parque das Nações"
--  ],
++++ b/data/places/parque-das-nacoes/place.json
+@@ -8,7 +8,7 @@
+   "matches": [
+     "Parque das Nações"
+   ],
 -  "source": "https://websummit.com/essentials/venue-essentials/",
--  "at": [
--    -9.0953,
--    38.7689
--  ],
--  "at_source": {
--    "url": "https://www.wikidata.org/wiki/Q1428475",
--    "read_at": "2026-11-20T10:00Z",
--    "how": "Wikidata coordinate location (P625), read on that item"
--  },
--  "wikidata": {
--    "id": "Q1428475",
--    "read_at": "2026-11-20T10:00Z",
--    "how": "read: the item is the Parque das Nações of this record (label and description checked)"
++  "source": "https://en.wikipedia.org/wiki/Parque_das_Na%C3%A7%C3%B5es",
+   "at": [
+     -9.0953,
+     38.7689
+@@ -22,5 +22,13 @@
+     "id": "Q1428475",
+     "read_at": "2026-11-20T10:00Z",
+     "how": "read: the item is the Parque das Nações of this record (label and description checked)"
 -  }
--}
++  },
++  "sources": [
++    {
++      "url": "https://en.wikipedia.org/wiki/Parque_das_Na%C3%A7%C3%B5es",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "Wikipedia (revision 1381510981, 23 October 2026): a civil parish and quarter of eastern Lisbon, formed from the former Expo 98 site and areas run by Parque Expo; Wikidata Q1428475"
++    }
++  ]
+ }
 diff --git a/data/places/pavilhao-de-portugal/place.json b/data/places/pavilhao-de-portugal/place.json
-deleted file mode 100644
-index 1e05ec46b..000000000
+index 1e05ec46b..95963db74 100644
 --- a/data/places/pavilhao-de-portugal/place.json
-+++ /dev/null
-@@ -1,13 +0,0 @@
--{
--  "$schema": "../../schemas/place.schema.json",
--  "id": "pavilhao-de-portugal",
--  "type": "place",
--  "name": "Pavilhão de Portugal",
--  "kind": "venue",
--  "located_in": "place:parque-das-nacoes",
--  "matches": [
--    "Pavilhão de Portugal, Alameda dos Oceanos, Parque das Nações, Lisbon"
--  ],
++++ b/data/places/pavilhao-de-portugal/place.json
+@@ -8,6 +8,20 @@
+   "matches": [
+     "Pavilhão de Portugal, Alameda dos Oceanos, Parque das Nações, Lisbon"
+   ],
 -  "source": "https://websummit.com/essentials/registration-essentials/",
 -  "note": "A registration point, Alameda dos Oceanos, as the summit lists it."
--}
++  "source": "https://www.ulisboa.pt/en/info/pavilhao-de-portugal",
++  "note": "A building by Álvaro Siza Vieira on Alameda dos Oceanos, built for Portugal at Expo 98; part of the Universidade de Lisboa's heritage since 2015, as its owner says.",
++  "sources": [
++    {
++      "url": "https://www.ulisboa.pt/en/info/pavilhao-de-portugal",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "the owner's own page (Universidade de Lisboa): part of the university's heritage since 1 August 2015"
++    },
++    {
++      "url": "https://en.wikipedia.org/wiki/Pavilh%C3%A3o_de_Portugal",
++      "read_on": "2026-12-01",
++      "by": "researcher@PrompTugal.dinis",
++      "how": "Wikipedia (revision 1358081826, 6 June 2026): a building by the architect Álvaro Siza Vieira on Alameda dos Oceanos in Parque das Nações, built for Portugal at Expo 98, a classified Monument of Public Interest; Wikidata Q1892495"
++    }
++  ]
+ }
 diff --git a/data/places/social-club/place.json b/data/places/social-club/place.json
 deleted file mode 100644
 index 8446ef3ae..000000000
@@ -161,42 +180,8 @@ index 8446ef3ae..000000000
 -  "source": "https://websummit.com/schedule/date/2026-11-09/page/1/",
 -  "note": "A Night Summit venue as the summit's schedule names it (\"Social Club (Night Summit), MEO Arena and FIL\", read by the programme desk); the schedule does not say which of the two buildings it is in."
 -}
-diff --git a/data/site/places-registry.json b/data/site/places-registry.json
-index 58c76c318..d4a7bc7f1 100644
---- a/data/site/places-registry.json
-+++ b/data/site/places-registry.json
-@@ -75,7 +75,6 @@
-     "new-zealand": "new-zealand",
-     "newham": "newham",
-     "olhao": "olhao",
--    "parque-das-nacoes": "parque-das-nacoes",
-     "portalegre": "portalegre",
-     "portimao": "portimao",
-     "porto": "porto",
-@@ -1141,21 +1140,6 @@
-       ],
-       "wikidata": null
-     },
--    {
--      "id": "parque-das-nacoes",
--      "name": "Parque das Nações",
--      "kind": "district",
--      "parent": "place:lisbon",
--      "country": "PT",
--      "timezone": null,
--      "aliases": [],
--      "seat": null,
--      "at": [
--        -9.0953,
--        38.7689
--      ],
--      "wikidata": "Q1428475"
--    },
-     {
-       "id": "portalegre",
-       "name": "Portalegre",
 diff --git a/data/websummit-only.json b/data/websummit-only.json
-index 5befa18fe..2012081cd 100644
+index 5befa18fe..65c59ed11 100644
 --- a/data/websummit-only.json
 +++ b/data/websummit-only.json
 @@ -68,9 +68,9 @@
@@ -206,9 +191,9 @@ index 5befa18fe..2012081cd 100644
 -      "total": 150,
 -      "websummit_only": 43,
 -      "other_source": 107,
-+      "total": 145,
++      "total": 148,
 +      "websummit_only": 37,
-+      "other_source": 108,
++      "other_source": 111,
        "no_source": 0
      }
    },
@@ -254,19 +239,3 @@ index 5befa18fe..2012081cd 100644
      {
        "place": "place:soul-kitchen-and-bar"
      },
-diff --git a/data/wikipedia/web-summit/meets.json b/data/wikipedia/web-summit/meets.json
-index 970737102..e1b93c35f 100644
---- a/data/wikipedia/web-summit/meets.json
-+++ b/data/wikipedia/web-summit/meets.json
-@@ -31,11 +31,6 @@
-       "how": "by hand",
-       "why": "the arena is half of the summit's venue as the summit names it, MEO Arena and FIL"
-     },
--    {
--      "wikipedia": "Parque das Nações",
--      "ref": "place:parque-das-nacoes",
--      "how": "exact name"
--    },
-     {
-       "wikipedia": "Portugal",
-       "ref": "place:portugal",
