@@ -1,0 +1,182 @@
+diff --git a/data/wikipedia/web-summit/links.json b/data/wikipedia/web-summit/links.json
+index 0a9f45b4e..fd804fa9d 100644
+--- a/data/wikipedia/web-summit/links.json
++++ b/data/wikipedia/web-summit/links.json
+@@ -381,7 +381,6 @@
+     "Águas Livres Aqueduct"
+   ],
+   "external": [
+-    "http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
+     "http://tood.org/blog/index.php/2016/06/08/tood-rise-conference-2016/",
+     "http://www.advantageaustria.org/ie/events/20130117_Web_Summit_for_Start-ups_Dublin_30-31_Octob.en.html",
+     "http://www.agriland.ie/news/food-summit-a-unique-opportunity-to-promote-irish-food/",
+@@ -398,7 +397,6 @@
+     "https://apnews.com/article/web-summit-paddy-cosgrave-gaza-israel-hamas-war-0b085e4004f6d87974975d275eac9ef7",
+     "https://beamstart.com/content/128497/web-summit-rise-2022-kuala-lumpur",
+     "https://blog.namsor.com/2016/11/10/gender-in-research-and-innovation/",
+-    "https://blog.websummit.com/heres-incredible-week-59115-people/",
+     "https://blogs.wsj.com/tech-europe/2011/10/28/dublin-hosts-worlds-technology-elite/?mg=blogs-wsj&url=http%253A%252F%252Fblogs.wsj.com%252Ftech-europe%252F2011%252F10%252F28%252Fdublin-hosts-worlds-technology-elite",
+     "https://collisionconf.com/",
+     "https://en.globes.co.il/en/article-web-summit-ceo-apologizes-and-condemns-hamas-1001460489",
+@@ -408,7 +406,6 @@
+     "https://medium.com/@WebSummitHQ/web-summit-2018-by-the-numbers-5d4c00fa074b",
+     "https://medium.com/@WebSummitHQ/what-are-militant-anarchists-leftist-trade-union-leaders-right-wing-populists-and-libertarians-3fe7b1ecc7b2",
+     "https://portuguese-american-journal.com/web-summit-lisbon-hosting-the-largest-tech-event-in-the-world-portugal/",
+-    "https://rio.websummit.com/",
+     "https://techcrunch.com/2012/10/20/dublin-web-summit-picks-smartthings-out-of-100-strong-startup-competition/",
+     "https://techcrunch.com/2020/12/02/web-summit-will-hold-rise-2022-in-kuala-lumpur-launch-a-new-event-in-tokyo/",
+     "https://techcrunch.com/2023/10/23/cosgrave-web-summit-event/",
+@@ -419,18 +416,10 @@
+     "https://web.archive.org/web/20130518131257/http://www.microsoft.com/BizSpark/NewsAndEvents/DWS2012.aspx",
+     "https://web.archive.org/web/20131202221532/http://www.realexpayments.ie/realex-payments-at-the-dublin-web-summit",
+     "https://web.archive.org/web/20131203012220/http://www.agriland.ie/news/food-summit-a-unique-opportunity-to-promote-irish-food/",
+-    "https://web.archive.org/web/20131203030320/http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
+     "https://web.archive.org/web/20160817004334/http://tood.org/blog/index.php/2016/06/08/tood-rise-conference-2016/",
+     "https://web.archive.org/web/20161114155547/http://tek.sapo.pt/mobile/android/artigo/o_web_summit_ja_acabou_no_proximo_ano_ha_mais-49536afe.html",
+     "https://web.archive.org/web/20170824215753/https://blog.namsor.com/2016/11/10/gender-in-research-and-innovation/",
+-    "https://web.archive.org/web/20190301185230/https://blog.websummit.com/heres-incredible-week-59115-people/",
+-    "https://web.archive.org/web/20200220224251/https://websummit.com/blog/top-speakers-web-summit-2019",
+     "https://web.archive.org/web/20201001225926/https://techpope.com/startups/nutrix-named-winner-of-web-summits-2019-pitch-competition/",
+-    "https://websummit.com/",
+-    "https://websummit.com/blog/top-speakers-web-summit-2019",
+-    "https://websummit.com/partners/event-partners",
+-    "https://websummit.com/speakers",
+-    "https://websummit.net/attendees/featured-attendees",
+     "https://www.bbc.com/news/world-europe-45201888",
+     "https://www.bloomberg.com/video/dublin-becomes-center-of-european-tech-world-k5J0ApPeRk6AIEsei5Rdjw.html",
+     "https://www.forbes.com/sites/jasonbloomberg/2018/11/09/seven-enterprise-startup-standouts-at-massive-websummit-conference/",
+diff --git a/data/wikipedia/web-summit/meets.json b/data/wikipedia/web-summit/meets.json
+index 970737102..4d66e4c75 100644
+--- a/data/wikipedia/web-summit/meets.json
++++ b/data/wikipedia/web-summit/meets.json
+@@ -170,21 +170,20 @@
+       "id": "W-02",
+       "kind": "gap",
+       "table_row": 17,
+-      "text": "The timeline ends at the November 2024 edition, though the article has a section headed 2025. AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports that the 2025 edition began on the Monday night in Lisbon and ended on the Thursday, with the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors and 2,725 startups; Web Summit's own post of 13 November 2025 gives the same figures.",
++      "text": "The timeline ends at the November 2024 edition, though the article has a section headed 2025. AICEP's Portugal Global (12 November 2025, from Jornal Económico) reports that the 2025 edition began on the Monday night in Lisbon and ended on the Thursday, with the organiser's figures: 71,386 attendees from 157 countries, 1,857 investors and 2,725 startups.",
+       "rests_on": [
+-        "https://portugalglobal.pt/noticias/2025/novembro/web-summit-evento-tecnologico-com-recorde-de-71386-participantes/",
+-        "https://websummit.com/blog/news/record-investors-at-web-summit-2025-bucking-industry-trends/"
++        "https://portugalglobal.pt/noticias/2025/novembro/web-summit-evento-tecnologico-com-recorde-de-71386-participantes/"
+       ],
+-      "proposal": "A 2025 row: November 10 to 13, MEO Arena and Lisbon Exhibition & Congress Centre, citing the organiser's post; the figures in the 2025 section."
++      "proposal": "A 2025 row: November 10 to 13, MEO Arena and Lisbon Exhibition & Congress Centre, citing AICEP's Portugal Global; the figures in the 2025 section."
+     },
+     {
+       "id": "W-03",
+       "kind": "gap",
+-      "text": "Nothing on the 2026 edition: Web Summit's venue page gives 9 to 12 November 2026 at the MEO Arena and FIL.",
++      "text": "Nothing on the 2026 edition: the European Health and Digital Executive Agency's event page gives 9 to 12 November 2026 at MEO Arena and FIL.",
+       "rests_on": [
+-        "https://websummit.com/essentials/venue-essentials/"
++        "https://hadea.ec.europa.eu/events/web-summit-2026-2026-11-09_en"
+       ],
+-      "proposal": "A 2026 row, citing the organiser; whether it goes in before the edition takes place is for the article's editors to weigh (WP:CRYSTAL allows a scheduled event that is almost certain to take place)."
++      "proposal": "A 2026 row, citing the Agency's event page; whether it goes in before the edition takes place is for the article's editors to weigh (WP:CRYSTAL allows a scheduled event that is almost certain to take place)."
+     },
+     {
+       "id": "W-04",
+diff --git a/data/wikipedia/web-summit/references.json b/data/wikipedia/web-summit/references.json
+index f5b6aa4f8..14a288924 100644
+--- a/data/wikipedia/web-summit/references.json
++++ b/data/wikipedia/web-summit/references.json
+@@ -107,7 +107,7 @@
+     {
+       "n": 8,
+       "note": "8",
+-      "url": "https://rio.websummit.com/",
++      "url": null,
+       "title": "Web Summit Rio",
+       "work": null,
+       "date": null,
+@@ -121,7 +121,7 @@
+     {
+       "n": 9,
+       "note": "9",
+-      "url": "https://websummit.com/partners/event-partners",
++      "url": null,
+       "title": "Meet Web Summit's global partners | Lisbon, November 1–4, 2022",
+       "work": "Web Summit | Lisbon",
+       "date": null,
+@@ -415,7 +415,7 @@
+     {
+       "n": 30,
+       "note": "30",
+-      "url": "https://websummit.com/",
++      "url": null,
+       "title": "Web Summit | Lisbon 2019 | Where the tech world meets",
+       "work": "Web Summit | Lisbon",
+       "date": null,
+@@ -429,12 +429,12 @@
+     {
+       "n": 31,
+       "note": "31",
+-      "url": "https://websummit.com/blog/top-speakers-web-summit-2019",
++      "url": null,
+       "title": "the original",
+       "work": null,
+       "date": null,
+       "accessed": "2021-02-12",
+-      "archive": "https://web.archive.org/web/20200220224251/https://websummit.com/blog/top-speakers-web-summit-2019",
++      "archive": null,
+       "text": "\"The Web Summit speakers our attendees can't wait to see\". 2019-11-03. Archived from the original on 2020-02-20. Retrieved 2021-02-12.",
+       "cited_by": [
+         "e99a1afa"
+@@ -549,7 +549,7 @@
+     {
+       "n": 39,
+       "note": "39",
+-      "url": "https://websummit.com/",
++      "url": null,
+       "title": "WEB SUMMIT | LISBON 2017 | WHERE THE TECH WORLD MEETS",
+       "work": "WEB SUMMIT | LISBON 2017",
+       "date": null,
+@@ -563,12 +563,12 @@
+     {
+       "n": 40,
+       "note": "40",
+-      "url": "https://blog.websummit.com/heres-incredible-week-59115-people/",
++      "url": null,
+       "title": "the original",
+       "work": null,
+       "date": null,
+       "accessed": "10 April 2018",
+-      "archive": "https://web.archive.org/web/20190301185230/https://blog.websummit.com/heres-incredible-week-59115-people/",
++      "archive": null,
+       "text": "\"Web Summit Blog 2017\". 6 November 2017. Archived from the original on 1 March 2019. Retrieved 10 April 2018.",
+       "cited_by": [
+         "d3db1df7"
+@@ -577,7 +577,7 @@
+     {
+       "n": 41,
+       "note": "41",
+-      "url": "https://websummit.com/speakers",
++      "url": null,
+       "title": "Speakers - The biggest names in tech | Web Summit",
+       "work": "WEB SUMMIT | LISBON 2017",
+       "date": null,
+@@ -636,7 +636,7 @@
+     {
+       "n": 45,
+       "note": "Attendees-45",
+-      "url": "https://websummit.net/attendees/featured-attendees",
++      "url": null,
+       "title": "Meet 53,056 attendees with tickets",
+       "work": null,
+       "date": null,
+@@ -820,12 +820,12 @@
+     {
+       "n": 58,
+       "note": "58",
+-      "url": "http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
++      "url": null,
+       "title": "the original",
+       "work": "Web Summit",
+       "date": null,
+       "accessed": "26 November 2013",
+-      "archive": "https://web.archive.org/web/20131203030320/http://blog.websummit.net/2013/10/22/the-story-behind-the-night-summit/",
++      "archive": null,
+       "text": "\"Dublin The story behind The Night Summit\". Web Summit. 22 October 2013. Archived from the original on 3 December 2013. Retrieved 26 November 2013.",
+       "cited_by": [
+         "c9d11790"
